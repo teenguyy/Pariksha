@@ -78,3 +78,6 @@ python generate_data.py  # rebuild the sample data (130+ attempts)
 
 ## Grading scheme
 A+ ≥ 90 · A ≥ 75 · B ≥ 60 · C ≥ 40 · F below 40
+
+## Contributors
+- Nupur Shree
