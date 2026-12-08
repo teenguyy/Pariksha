@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Question bank{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <div class="eyebrow">questions.json</div>
+    <h1 style="font-size:46px">Question bank</h1>
+    <p class="muted">{{ total }} questions across {{ topics|length }} topics. Search uses a list comprehension; id lookup uses recursive binary search.</p>
+  </div>
+</div>
+
+<details class="add card">
+  <summary class="btn btn-saffron">+ Add a question</summary>
+  <form method="post" action="{{ url_for('add_question') }}" id="addForm">
+    <div class="row2">
+      <label class="field">Topic
+        <select class="input" name="topic" required>{% for t in topics %}<option>{{ t }}</option>{% endfor %}</select>
+      </label>
+      <div class="row2">
+        <label class="field">Type
+          <select class="input" name="qtype" id="qtype"><option value="mcq">Multiple choice</option><option value="tf">True / False</option></select>
+        </label>
+        <label class="field">Difficulty
+          <select class="input" name="difficulty"><option>easy</option><option selected>medium</option><option>hard</option></select>
+        </label>
+      </div>
+    </div>
+    <label class="field">Question<textarea class="input" name="text" required placeholder="Type the question..."></textarea></label>
+    <div id="mcqBox">
+      <div class="row2">
+        {% for i in range(4) %}
+        <label class="field">Option {{ LETTERS[i] }} <span class="muted" style="font-weight:500">{{ '(optional)' if i > 1 }}</span>
+          <input class="input" name="opt{{ i }}" {{ 'required' if i < 2 }}>
+        </label>
+        {% endfor %}
+      </div>
+      <label class="field">Correct option
+        <select class="input" name="answer">{% for i in range(4) %}<option value="{{ i }}">{{ LETTERS[i] }}</option>{% endfor %}</select>
+      </label>
+    </div>
+    <div id="tfBox" style="display:none">
+      <label class="field">Correct answer
+        <select class="input" name="tf_answer"><option value="true">True</option><option value="false">False</option></select>
+      </label>
+    </div>
+    <label class="field">Explanation (shown after the test)<input class="input" name="explanation"></label>
+    <button class="btn btn-primary">Save question</button>
+  </form>
+</details>
+
+<form class="searchbar" method="get">
+  <input class="input" name="q" value="{{ keyword }}" placeholder="Search questions, e.g. lambda, dict, groupby...">
+  <input type="hidden" name="topic" value="{{ topic }}">
+  <button class="btn btn-primary">Search</button>
+</form>
+<div class="filter">
+  <a href="{{ url_for('question_bank', q=keyword) }}" class="{{ 'on' if topic == 'All' }}">All · {{ total }}</a>
+  {% for t in topics %}<a href="{{ url_for('question_bank', topic=t, q=keyword) }}" class="{{ 'on' if t == topic }}">{{ t }} · {{ counts[t] }}</a>{% endfor %}
+</div>
+
+{% if not questions %}
+  <div class="card empty"><h3>No questions match “{{ keyword }}”</h3></div>
+{% else %}
+<div class="qlist">
+  {% for q in questions %}
+  <article class="card qitem">
+    <div class="qmeta"><span class="id">#{{ q.qid }} · {{ 'MCQ' if q.qtype == 'mcq' else 'True/False' }}</span><span class="chip">{{ q.topic }}</span><span class="chip {{ q.difficulty }}">{{ q.difficulty }}</span></div>
+    <p class="qtext">{{ q.text }}</p>
+    {% if q.code %}<pre class="code">{{ q.code }}</pre>{% endif %}
+    <ol>
+      {% for opt in q.options %}<li class="{{ 'right' if loop.index0 == q.correct_index() }}">{{ LETTERS[loop.index0] }}) {{ opt }}</li>{% endfor %}
+    </ol>
+  </article>
+  {% endfor %}
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const qtype = document.getElementById("qtype");
+  qtype.addEventListener("change", () => {
+    const tf = qtype.value === "tf";
+    document.getElementById("mcqBox").style.display = tf ? "none" : "";
+    document.getElementById("tfBox").style.display = tf ? "" : "none";
+    document.querySelectorAll("#mcqBox input[name=opt0], #mcqBox input[name=opt1]").forEach(i => i.required = !tf);
+  });
+</script>
+{% endblock %}

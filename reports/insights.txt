@@ -1,0 +1,29 @@
+PARIKSHA - INSIGHTS SUMMARY
+========================================
+Attempts analysed : 130  (from 134 raw rows)
+Cleaning          : removed 4 duplicate attempts and 10 duplicate answers; filled 3 missing names and 6 missing times.
+
+Average score     : 60.5%   (median 60.0%, std 20.6)
+Middle 50%        : 40% to 80%
+Pass rate (>=40%) : 86.9%
+Avg time/question : 34.5 seconds
+Time vs score     : correlation -0.05 (little link between speed and marks)
+
+Weakest topic     : OOP & Exceptions (48.5% correct)
+Strongest topic   : Python Basics (78.2% correct)
+
+Hardest questions:
+  Q508  15% correct  [OOP & Exceptions] What does this code print?
+  Q510  22% correct  [OOP & Exceptions] A child class can call super().__init__() to run its parent's constructor.
+  Q607  25% correct  [Pandas & NumPy] What does df.sort_values("score", ascending=False).head(3) return?
+  Q409  29% correct  [Data Structures] What does this code print?
+  Q110  31% correct  [Python Basics] What does print(2 ** 3 ** 2) print?
+
+Top 5 students (best attempt):
+  1. Aadhya Chopra        100.0%  (Python Basics)
+  2. Manpreet Khan        100.0%  (Python Basics)
+  3. Yash Sharma          100.0%  (Pandas & NumPy)
+  4. Tanya Das            100.0%  (Python Basics)
+  5. Aarav Reddy          100.0%  (Python Basics)
+
+Advice: revise 'OOP & Exceptions' first, especially its hard questions.

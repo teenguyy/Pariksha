@@ -1,0 +1,1176 @@
+attempt_id,question_id,topic,qtype,difficulty,given,is_correct
+ABDCDF87A,307,Functions,mcq,hard,2,0
+ABDCDF87A,302,Functions,mcq,easy,2,1
+ABDCDF87A,301,Functions,mcq,easy,1,1
+ABDCDF87A,305,Functions,mcq,medium,2,0
+ABDCDF87A,310,Functions,mcq,hard,0,0
+ABDCDF87A,303,Functions,mcq,medium,,0
+ABDCDF87A,304,Functions,tf,medium,1,0
+ABDCDF87A,308,Functions,tf,easy,0,1
+ABDCDF87A,306,Functions,mcq,medium,2,0
+ABDCDF87A,309,Functions,mcq,medium,3,0
+A25F07ECE,201,Control Flow,mcq,easy,2,1
+A25F07ECE,208,Control Flow,mcq,medium,1,0
+A25F07ECE,204,Control Flow,mcq,medium,0,1
+A25F07ECE,206,Control Flow,tf,medium,0,1
+A25F07ECE,207,Control Flow,mcq,easy,2,1
+A25F07ECE,203,Control Flow,tf,easy,0,1
+A25F07ECE,202,Control Flow,mcq,easy,0,1
+A25F07ECE,210,Control Flow,tf,hard,0,0
+A25F07ECE,209,Control Flow,mcq,hard,1,0
+A25F07ECE,205,Control Flow,mcq,medium,,0
+A7900C17B,302,Functions,mcq,easy,2,1
+A7900C17B,404,Data Structures,tf,easy,0,1
+A7900C17B,507,OOP & Exceptions,tf,easy,1,0
+A7900C17B,105,Python Basics,tf,easy,0,1
+A7900C17B,110,Python Basics,mcq,hard,3,0
+A7900C17B,401,Data Structures,mcq,easy,2,1
+A7900C17B,506,OOP & Exceptions,mcq,medium,0,1
+A7900C17B,307,Functions,mcq,hard,1,1
+A7900C17B,107,Python Basics,tf,medium,1,1
+A7900C17B,207,Control Flow,mcq,easy,2,1
+A7900C17B,101,Python Basics,mcq,easy,1,1
+A7900C17B,206,Control Flow,tf,medium,0,1
+A7900C17B,303,Functions,mcq,medium,3,0
+A7900C17B,204,Control Flow,mcq,medium,2,0
+A7900C17B,502,OOP & Exceptions,mcq,easy,0,0
+ADE60C0D9,504,OOP & Exceptions,mcq,medium,0,0
+ADE60C0D9,507,OOP & Exceptions,tf,easy,0,1
+ADE60C0D9,503,OOP & Exceptions,tf,medium,0,1
+ADE60C0D9,505,OOP & Exceptions,mcq,medium,2,0
+ADE60C0D9,502,OOP & Exceptions,mcq,easy,3,0
+ADE60C0D9,510,OOP & Exceptions,tf,hard,1,0
+ADE60C0D9,509,OOP & Exceptions,mcq,medium,0,0
+ADE60C0D9,506,OOP & Exceptions,mcq,medium,0,1
+ADE60C0D9,501,OOP & Exceptions,mcq,easy,1,1
+ADE60C0D9,508,OOP & Exceptions,mcq,hard,2,0
+AAA8709FA,504,OOP & Exceptions,mcq,medium,2,0
+AAA8709FA,409,Data Structures,mcq,hard,0,0
+AAA8709FA,209,Control Flow,mcq,hard,1,0
+AAA8709FA,605,Pandas & NumPy,mcq,medium,0,1
+AAA8709FA,306,Functions,mcq,medium,1,1
+AAA8709FA,109,Python Basics,mcq,medium,0,1
+AAA8709FA,509,OOP & Exceptions,mcq,medium,2,0
+AAA8709FA,201,Control Flow,mcq,easy,2,1
+AAA8709FA,404,Data Structures,tf,easy,0,1
+AAA8709FA,503,OOP & Exceptions,tf,medium,0,1
+A045949FC,106,Python Basics,mcq,medium,1,1
+A045949FC,102,Python Basics,mcq,easy,2,1
+A045949FC,101,Python Basics,mcq,easy,1,1
+A045949FC,109,Python Basics,mcq,medium,0,1
+A045949FC,103,Python Basics,mcq,easy,1,1
+AB953BBD4,403,Data Structures,mcq,medium,1,1
+AB953BBD4,408,Data Structures,tf,medium,1,1
+AB953BBD4,407,Data Structures,mcq,medium,1,0
+AB953BBD4,404,Data Structures,tf,easy,0,1
+AB953BBD4,401,Data Structures,mcq,easy,2,1
+AB953BBD4,402,Data Structures,mcq,easy,1,1
+AB953BBD4,410,Data Structures,mcq,easy,2,1
+AB953BBD4,406,Data Structures,mcq,medium,2,1
+AB953BBD4,405,Data Structures,mcq,medium,1,1
+AB953BBD4,409,Data Structures,mcq,hard,3,0
+A36968D07,603,Pandas & NumPy,mcq,medium,1,0
+A36968D07,602,Pandas & NumPy,mcq,easy,3,0
+A36968D07,609,Pandas & NumPy,mcq,medium,1,1
+A36968D07,604,Pandas & NumPy,tf,medium,1,0
+A36968D07,606,Pandas & NumPy,mcq,medium,1,1
+A36968D07,607,Pandas & NumPy,mcq,hard,3,0
+A36968D07,601,Pandas & NumPy,mcq,easy,3,0
+A36968D07,608,Pandas & NumPy,tf,easy,1,0
+A36968D07,605,Pandas & NumPy,mcq,medium,0,1
+A36968D07,610,Pandas & NumPy,mcq,hard,0,1
+ACD01D6B5,310,Functions,mcq,hard,3,0
+ACD01D6B5,306,Functions,mcq,medium,3,0
+ACD01D6B5,302,Functions,mcq,easy,2,1
+ACD01D6B5,301,Functions,mcq,easy,1,1
+ACD01D6B5,307,Functions,mcq,hard,3,0
+ACD01D6B5,304,Functions,tf,medium,,0
+ACD01D6B5,305,Functions,mcq,medium,2,0
+ACD01D6B5,308,Functions,tf,easy,0,1
+ACD01D6B5,309,Functions,mcq,medium,0,1
+ACD01D6B5,303,Functions,mcq,medium,1,0
+ADC8A6C9C,304,Functions,tf,medium,1,0
+ADC8A6C9C,310,Functions,mcq,hard,1,0
+ADC8A6C9C,301,Functions,mcq,easy,1,1
+ADC8A6C9C,305,Functions,mcq,medium,0,1
+ADC8A6C9C,308,Functions,tf,easy,0,1
+AC98BFE71,209,Control Flow,mcq,hard,2,0
+AC98BFE71,203,Control Flow,tf,easy,0,1
+AC98BFE71,205,Control Flow,mcq,medium,3,0
+AC98BFE71,202,Control Flow,mcq,easy,0,1
+AC98BFE71,206,Control Flow,tf,medium,0,1
+A32254347,503,OOP & Exceptions,tf,medium,0,1
+A32254347,507,OOP & Exceptions,tf,easy,0,1
+A32254347,501,OOP & Exceptions,mcq,easy,3,0
+A32254347,505,OOP & Exceptions,mcq,medium,0,0
+A32254347,502,OOP & Exceptions,mcq,easy,1,1
+A90BA58EB,602,Pandas & NumPy,mcq,easy,3,0
+A90BA58EB,603,Pandas & NumPy,mcq,medium,0,1
+A90BA58EB,610,Pandas & NumPy,mcq,hard,0,1
+A90BA58EB,606,Pandas & NumPy,mcq,medium,1,1
+A90BA58EB,604,Pandas & NumPy,tf,medium,0,1
+A90BA58EB,608,Pandas & NumPy,tf,easy,0,1
+A90BA58EB,605,Pandas & NumPy,mcq,medium,0,1
+A90BA58EB,609,Pandas & NumPy,mcq,medium,2,0
+A90BA58EB,601,Pandas & NumPy,mcq,easy,0,1
+A90BA58EB,607,Pandas & NumPy,mcq,hard,1,1
+A19E11CD4,501,OOP & Exceptions,mcq,easy,1,1
+A19E11CD4,104,Python Basics,mcq,medium,2,0
+A19E11CD4,610,Pandas & NumPy,mcq,hard,0,1
+A19E11CD4,602,Pandas & NumPy,mcq,easy,1,1
+A19E11CD4,510,OOP & Exceptions,tf,hard,1,0
+A19E11CD4,609,Pandas & NumPy,mcq,medium,1,1
+A19E11CD4,506,OOP & Exceptions,mcq,medium,2,0
+A19E11CD4,109,Python Basics,mcq,medium,0,1
+A19E11CD4,502,OOP & Exceptions,mcq,easy,1,1
+A19E11CD4,406,Data Structures,mcq,medium,2,1
+AF56ADF91,606,Pandas & NumPy,mcq,medium,0,0
+AF56ADF91,604,Pandas & NumPy,tf,medium,1,0
+AF56ADF91,602,Pandas & NumPy,mcq,easy,2,0
+AF56ADF91,609,Pandas & NumPy,mcq,medium,2,0
+AF56ADF91,605,Pandas & NumPy,mcq,medium,,0
+AF56ADF91,610,Pandas & NumPy,mcq,hard,3,0
+AF56ADF91,607,Pandas & NumPy,mcq,hard,2,0
+AF56ADF91,601,Pandas & NumPy,mcq,easy,0,1
+AF56ADF91,608,Pandas & NumPy,tf,easy,0,1
+AF56ADF91,603,Pandas & NumPy,mcq,medium,3,0
+AB946AD84,405,Data Structures,mcq,medium,0,0
+AB946AD84,409,Data Structures,mcq,hard,2,0
+AB946AD84,407,Data Structures,mcq,medium,1,0
+AB946AD84,406,Data Structures,mcq,medium,,0
+AB946AD84,410,Data Structures,mcq,easy,2,1
+AB946AD84,408,Data Structures,tf,medium,0,0
+AB946AD84,403,Data Structures,mcq,medium,0,0
+AB946AD84,404,Data Structures,tf,easy,0,1
+AB946AD84,401,Data Structures,mcq,easy,2,1
+AB946AD84,402,Data Structures,mcq,easy,3,0
+A98AE6236,608,Pandas & NumPy,tf,easy,0,1
+A98AE6236,605,Pandas & NumPy,mcq,medium,0,1
+A98AE6236,609,Pandas & NumPy,mcq,medium,1,1
+A98AE6236,603,Pandas & NumPy,mcq,medium,0,1
+A98AE6236,604,Pandas & NumPy,tf,medium,1,0
+A98AE6236,607,Pandas & NumPy,mcq,hard,0,0
+A98AE6236,606,Pandas & NumPy,mcq,medium,1,1
+A98AE6236,601,Pandas & NumPy,mcq,easy,0,1
+A98AE6236,602,Pandas & NumPy,mcq,easy,1,1
+A98AE6236,610,Pandas & NumPy,mcq,hard,0,1
+AED9EBBBA,401,Data Structures,mcq,easy,3,0
+AED9EBBBA,306,Functions,mcq,medium,1,1
+AED9EBBBA,505,OOP & Exceptions,mcq,medium,3,0
+AED9EBBBA,509,OOP & Exceptions,mcq,medium,1,1
+AED9EBBBA,606,Pandas & NumPy,mcq,medium,3,0
+AED9EBBBA,109,Python Basics,mcq,medium,0,1
+AED9EBBBA,410,Data Structures,mcq,easy,2,1
+AED9EBBBA,404,Data Structures,tf,easy,1,0
+AED9EBBBA,103,Python Basics,mcq,easy,2,0
+AED9EBBBA,508,OOP & Exceptions,mcq,hard,3,0
+AED9EBBBA,204,Control Flow,mcq,medium,3,0
+AED9EBBBA,604,Pandas & NumPy,tf,medium,1,0
+AED9EBBBA,201,Control Flow,mcq,easy,2,1
+AED9EBBBA,108,Python Basics,mcq,easy,,0
+AED9EBBBA,608,Pandas & NumPy,tf,easy,1,0
+A5E113772,304,Functions,tf,medium,0,1
+A5E113772,303,Functions,mcq,medium,0,1
+A5E113772,309,Functions,mcq,medium,0,1
+A5E113772,302,Functions,mcq,easy,2,1
+A5E113772,301,Functions,mcq,easy,,0
+A5E113772,308,Functions,tf,easy,0,1
+A5E113772,306,Functions,mcq,medium,1,1
+A5E113772,305,Functions,mcq,medium,0,1
+A5E113772,307,Functions,mcq,hard,1,1
+A5E113772,310,Functions,mcq,hard,1,0
+A0A79E747,207,Control Flow,mcq,easy,2,1
+A0A79E747,205,Control Flow,mcq,medium,0,0
+A0A79E747,202,Control Flow,mcq,easy,1,0
+A0A79E747,206,Control Flow,tf,medium,0,1
+A0A79E747,210,Control Flow,tf,hard,1,1
+A0A79E747,201,Control Flow,mcq,easy,2,1
+A0A79E747,209,Control Flow,mcq,hard,0,1
+A0A79E747,203,Control Flow,tf,easy,0,1
+A0A79E747,204,Control Flow,mcq,medium,,0
+A0A79E747,208,Control Flow,mcq,medium,0,1
+ABAB9729F,410,Data Structures,mcq,easy,2,1
+ABAB9729F,407,Data Structures,mcq,medium,0,1
+ABAB9729F,409,Data Structures,mcq,hard,3,0
+ABAB9729F,401,Data Structures,mcq,easy,2,1
+ABAB9729F,403,Data Structures,mcq,medium,3,0
+A4648A5E9,309,Functions,mcq,medium,0,1
+A4648A5E9,308,Functions,tf,easy,0,1
+A4648A5E9,301,Functions,mcq,easy,1,1
+A4648A5E9,304,Functions,tf,medium,0,1
+A4648A5E9,310,Functions,mcq,hard,2,1
+A4648A5E9,307,Functions,mcq,hard,3,0
+A4648A5E9,302,Functions,mcq,easy,2,1
+A4648A5E9,306,Functions,mcq,medium,1,1
+A4648A5E9,303,Functions,mcq,medium,0,1
+A4648A5E9,305,Functions,mcq,medium,0,1
+A907E7A2D,304,Functions,tf,medium,0,1
+A907E7A2D,306,Functions,mcq,medium,1,1
+A907E7A2D,301,Functions,mcq,easy,1,1
+A907E7A2D,302,Functions,mcq,easy,2,1
+A907E7A2D,307,Functions,mcq,hard,2,0
+A907E7A2D,305,Functions,mcq,medium,3,0
+A907E7A2D,308,Functions,tf,easy,1,0
+A907E7A2D,303,Functions,mcq,medium,2,0
+A907E7A2D,309,Functions,mcq,medium,1,0
+A907E7A2D,310,Functions,mcq,hard,2,1
+A545EFA00,509,OOP & Exceptions,mcq,medium,0,0
+A545EFA00,506,OOP & Exceptions,mcq,medium,0,1
+A545EFA00,510,OOP & Exceptions,tf,hard,1,0
+A545EFA00,507,OOP & Exceptions,tf,easy,0,1
+A545EFA00,503,OOP & Exceptions,tf,medium,0,1
+A545EFA00,504,OOP & Exceptions,mcq,medium,1,1
+A545EFA00,502,OOP & Exceptions,mcq,easy,2,0
+A545EFA00,508,OOP & Exceptions,mcq,hard,1,0
+A545EFA00,505,OOP & Exceptions,mcq,medium,1,1
+A545EFA00,501,OOP & Exceptions,mcq,easy,1,1
+AC0B2C046,205,Control Flow,mcq,medium,1,1
+AC0B2C046,206,Control Flow,tf,medium,0,1
+AC0B2C046,203,Control Flow,tf,easy,1,0
+AC0B2C046,202,Control Flow,mcq,easy,3,0
+AC0B2C046,209,Control Flow,mcq,hard,0,1
+AC0B2C046,201,Control Flow,mcq,easy,0,0
+AC0B2C046,204,Control Flow,mcq,medium,0,1
+AC0B2C046,210,Control Flow,tf,hard,0,0
+AC0B2C046,208,Control Flow,mcq,medium,3,0
+AC0B2C046,207,Control Flow,mcq,easy,2,1
+A1DFD092D,506,OOP & Exceptions,mcq,medium,0,1
+A1DFD092D,501,OOP & Exceptions,mcq,easy,0,0
+A1DFD092D,508,OOP & Exceptions,mcq,hard,1,0
+A1DFD092D,504,OOP & Exceptions,mcq,medium,3,0
+A1DFD092D,510,OOP & Exceptions,tf,hard,1,0
+A1D12E177,508,OOP & Exceptions,mcq,hard,1,0
+A1D12E177,505,OOP & Exceptions,mcq,medium,1,1
+A1D12E177,501,OOP & Exceptions,mcq,easy,1,1
+A1D12E177,509,OOP & Exceptions,mcq,medium,2,0
+A1D12E177,503,OOP & Exceptions,tf,medium,0,1
+A1D12E177,502,OOP & Exceptions,mcq,easy,1,1
+A1D12E177,507,OOP & Exceptions,tf,easy,,0
+A1D12E177,506,OOP & Exceptions,mcq,medium,2,0
+A1D12E177,504,OOP & Exceptions,mcq,medium,1,1
+A1D12E177,510,OOP & Exceptions,tf,hard,1,0
+A3CBBC44C,402,Data Structures,mcq,easy,1,1
+A3CBBC44C,408,Data Structures,tf,medium,,0
+A3CBBC44C,406,Data Structures,mcq,medium,2,1
+A3CBBC44C,401,Data Structures,mcq,easy,2,1
+A3CBBC44C,404,Data Structures,tf,easy,1,0
+A3CBBC44C,405,Data Structures,mcq,medium,1,1
+A3CBBC44C,403,Data Structures,mcq,medium,2,0
+A3CBBC44C,407,Data Structures,mcq,medium,0,1
+A3CBBC44C,410,Data Structures,mcq,easy,2,1
+A3CBBC44C,409,Data Structures,mcq,hard,2,0
+A91E6658E,610,Pandas & NumPy,mcq,hard,3,0
+A91E6658E,501,OOP & Exceptions,mcq,easy,3,0
+A91E6658E,205,Control Flow,mcq,medium,1,1
+A91E6658E,410,Data Structures,mcq,easy,2,1
+A91E6658E,408,Data Structures,tf,medium,1,1
+A59ACEEBD,101,Python Basics,mcq,easy,1,1
+A59ACEEBD,106,Python Basics,mcq,medium,1,1
+A59ACEEBD,107,Python Basics,tf,medium,1,1
+A59ACEEBD,110,Python Basics,mcq,hard,1,1
+A59ACEEBD,104,Python Basics,mcq,medium,0,1
+A59ACEEBD,102,Python Basics,mcq,easy,2,1
+A59ACEEBD,109,Python Basics,mcq,medium,0,1
+A59ACEEBD,105,Python Basics,tf,easy,0,1
+A59ACEEBD,108,Python Basics,mcq,easy,0,1
+A59ACEEBD,103,Python Basics,mcq,easy,1,1
+A951D5976,110,Python Basics,mcq,hard,3,0
+A951D5976,108,Python Basics,mcq,easy,0,1
+A951D5976,109,Python Basics,mcq,medium,0,1
+A951D5976,101,Python Basics,mcq,easy,1,1
+A951D5976,106,Python Basics,mcq,medium,1,1
+A951D5976,103,Python Basics,mcq,easy,1,1
+A951D5976,104,Python Basics,mcq,medium,,0
+A951D5976,102,Python Basics,mcq,easy,2,1
+A951D5976,107,Python Basics,tf,medium,1,1
+A951D5976,105,Python Basics,tf,easy,0,1
+A9A586745,610,Pandas & NumPy,mcq,hard,0,1
+A9A586745,606,Pandas & NumPy,mcq,medium,1,1
+A9A586745,603,Pandas & NumPy,mcq,medium,0,1
+A9A586745,609,Pandas & NumPy,mcq,medium,1,1
+A9A586745,608,Pandas & NumPy,tf,easy,0,1
+A8C789447,207,Control Flow,mcq,easy,2,1
+A8C789447,203,Control Flow,tf,easy,,0
+A8C789447,210,Control Flow,tf,hard,0,0
+A8C789447,204,Control Flow,mcq,medium,2,0
+A8C789447,202,Control Flow,mcq,easy,0,1
+A8C789447,206,Control Flow,tf,medium,0,1
+A8C789447,208,Control Flow,mcq,medium,2,0
+A8C789447,201,Control Flow,mcq,easy,2,1
+A8C789447,205,Control Flow,mcq,medium,1,1
+A8C789447,209,Control Flow,mcq,hard,0,1
+ADC41F4FA,506,OOP & Exceptions,mcq,medium,2,0
+ADC41F4FA,503,OOP & Exceptions,tf,medium,0,1
+ADC41F4FA,507,OOP & Exceptions,tf,easy,1,0
+ADC41F4FA,509,OOP & Exceptions,mcq,medium,1,1
+ADC41F4FA,505,OOP & Exceptions,mcq,medium,1,1
+ADC41F4FA,502,OOP & Exceptions,mcq,easy,,0
+ADC41F4FA,504,OOP & Exceptions,mcq,medium,2,0
+ADC41F4FA,508,OOP & Exceptions,mcq,hard,1,0
+ADC41F4FA,510,OOP & Exceptions,tf,hard,0,1
+ADC41F4FA,501,OOP & Exceptions,mcq,easy,1,1
+A6F1560AB,105,Python Basics,tf,easy,0,1
+A6F1560AB,107,Python Basics,tf,medium,1,1
+A6F1560AB,101,Python Basics,mcq,easy,1,1
+A6F1560AB,102,Python Basics,mcq,easy,0,0
+A6F1560AB,104,Python Basics,mcq,medium,0,1
+A6F1560AB,106,Python Basics,mcq,medium,1,1
+A6F1560AB,110,Python Basics,mcq,hard,2,0
+A6F1560AB,109,Python Basics,mcq,medium,,0
+A6F1560AB,103,Python Basics,mcq,easy,1,1
+A6F1560AB,108,Python Basics,mcq,easy,0,1
+A329D924A,604,Pandas & NumPy,tf,medium,0,1
+A329D924A,605,Pandas & NumPy,mcq,medium,1,0
+A329D924A,602,Pandas & NumPy,mcq,easy,2,0
+A329D924A,601,Pandas & NumPy,mcq,easy,0,1
+A329D924A,606,Pandas & NumPy,mcq,medium,0,0
+A329D924A,608,Pandas & NumPy,tf,easy,1,0
+A329D924A,607,Pandas & NumPy,mcq,hard,2,0
+A329D924A,610,Pandas & NumPy,mcq,hard,1,0
+A329D924A,603,Pandas & NumPy,mcq,medium,1,0
+A329D924A,609,Pandas & NumPy,mcq,medium,0,0
+AF5CCE97B,202,Control Flow,mcq,easy,1,0
+AF5CCE97B,203,Control Flow,tf,easy,1,0
+AF5CCE97B,210,Control Flow,tf,hard,0,0
+AF5CCE97B,206,Control Flow,tf,medium,0,1
+AF5CCE97B,207,Control Flow,mcq,easy,2,1
+AF5CCE97B,209,Control Flow,mcq,hard,1,0
+AF5CCE97B,204,Control Flow,mcq,medium,0,1
+AF5CCE97B,205,Control Flow,mcq,medium,1,1
+AF5CCE97B,208,Control Flow,mcq,medium,2,0
+AF5CCE97B,201,Control Flow,mcq,easy,0,0
+A4567A908,403,Data Structures,mcq,medium,3,0
+A4567A908,408,Data Structures,tf,medium,1,1
+A4567A908,409,Data Structures,mcq,hard,2,0
+A4567A908,410,Data Structures,mcq,easy,0,0
+A4567A908,407,Data Structures,mcq,medium,1,0
+A1353B240,505,OOP & Exceptions,mcq,medium,2,0
+A1353B240,510,OOP & Exceptions,tf,hard,1,0
+A1353B240,508,OOP & Exceptions,mcq,hard,0,1
+A1353B240,506,OOP & Exceptions,mcq,medium,0,1
+A1353B240,503,OOP & Exceptions,tf,medium,0,1
+A1353B240,504,OOP & Exceptions,mcq,medium,0,0
+A1353B240,507,OOP & Exceptions,tf,easy,0,1
+A1353B240,501,OOP & Exceptions,mcq,easy,1,1
+A1353B240,502,OOP & Exceptions,mcq,easy,3,0
+A1353B240,509,OOP & Exceptions,mcq,medium,2,0
+AEDB19616,501,OOP & Exceptions,mcq,easy,1,1
+AEDB19616,503,OOP & Exceptions,tf,medium,1,0
+AEDB19616,602,Pandas & NumPy,mcq,easy,1,1
+AEDB19616,305,Functions,mcq,medium,0,1
+AEDB19616,309,Functions,mcq,medium,3,0
+AEDB19616,609,Pandas & NumPy,mcq,medium,1,1
+AEDB19616,404,Data Structures,tf,easy,0,1
+AEDB19616,207,Control Flow,mcq,easy,1,0
+AEDB19616,407,Data Structures,mcq,medium,0,1
+AEDB19616,202,Control Flow,mcq,easy,0,1
+AEDB19616,504,OOP & Exceptions,mcq,medium,2,0
+AEDB19616,107,Python Basics,tf,medium,1,1
+AEDB19616,205,Control Flow,mcq,medium,0,0
+AEDB19616,302,Functions,mcq,easy,3,0
+AEDB19616,103,Python Basics,mcq,easy,1,1
+A93328D12,508,OOP & Exceptions,mcq,hard,1,0
+A93328D12,507,OOP & Exceptions,tf,easy,0,1
+A93328D12,503,OOP & Exceptions,tf,medium,1,0
+A93328D12,510,OOP & Exceptions,tf,hard,1,0
+A93328D12,502,OOP & Exceptions,mcq,easy,1,1
+A93328D12,505,OOP & Exceptions,mcq,medium,1,1
+A93328D12,509,OOP & Exceptions,mcq,medium,,0
+A93328D12,506,OOP & Exceptions,mcq,medium,1,0
+A93328D12,501,OOP & Exceptions,mcq,easy,1,1
+A93328D12,504,OOP & Exceptions,mcq,medium,1,1
+A6C74B195,410,Data Structures,mcq,easy,2,1
+A6C74B195,402,Data Structures,mcq,easy,1,1
+A6C74B195,404,Data Structures,tf,easy,0,1
+A6C74B195,405,Data Structures,mcq,medium,0,0
+A6C74B195,408,Data Structures,tf,medium,1,1
+A6C74B195,406,Data Structures,mcq,medium,2,1
+A6C74B195,403,Data Structures,mcq,medium,2,0
+A6C74B195,409,Data Structures,mcq,hard,3,0
+A6C74B195,407,Data Structures,mcq,medium,0,1
+A6C74B195,401,Data Structures,mcq,easy,2,1
+A916A0C09,209,Control Flow,mcq,hard,0,1
+A916A0C09,210,Control Flow,tf,hard,1,1
+A916A0C09,202,Control Flow,mcq,easy,0,1
+A916A0C09,203,Control Flow,tf,easy,0,1
+A916A0C09,204,Control Flow,mcq,medium,1,0
+A916A0C09,201,Control Flow,mcq,easy,0,0
+A916A0C09,206,Control Flow,tf,medium,0,1
+A916A0C09,205,Control Flow,mcq,medium,1,1
+A916A0C09,207,Control Flow,mcq,easy,2,1
+A916A0C09,208,Control Flow,mcq,medium,0,1
+A2036CDC2,410,Data Structures,mcq,easy,2,1
+A2036CDC2,406,Data Structures,mcq,medium,2,1
+A2036CDC2,404,Data Structures,tf,easy,0,1
+A2036CDC2,405,Data Structures,mcq,medium,1,1
+A2036CDC2,408,Data Structures,tf,medium,1,1
+A2036CDC2,403,Data Structures,mcq,medium,1,1
+A2036CDC2,407,Data Structures,mcq,medium,0,1
+A2036CDC2,402,Data Structures,mcq,easy,1,1
+A2036CDC2,409,Data Structures,mcq,hard,1,1
+A2036CDC2,401,Data Structures,mcq,easy,2,1
+A208F414B,610,Pandas & NumPy,mcq,hard,,0
+A208F414B,604,Pandas & NumPy,tf,medium,0,1
+A208F414B,607,Pandas & NumPy,mcq,hard,2,0
+A208F414B,603,Pandas & NumPy,mcq,medium,0,1
+A208F414B,605,Pandas & NumPy,mcq,medium,2,0
+AC52429A6,208,Control Flow,mcq,medium,2,0
+AC52429A6,210,Control Flow,tf,hard,1,1
+AC52429A6,205,Control Flow,mcq,medium,3,0
+AC52429A6,202,Control Flow,mcq,easy,0,1
+AC52429A6,201,Control Flow,mcq,easy,2,1
+AC52429A6,206,Control Flow,tf,medium,0,1
+AC52429A6,203,Control Flow,tf,easy,1,0
+AC52429A6,207,Control Flow,mcq,easy,2,1
+AC52429A6,209,Control Flow,mcq,hard,2,0
+AC52429A6,204,Control Flow,mcq,medium,0,1
+AF1BC0197,208,Control Flow,mcq,medium,0,1
+AF1BC0197,201,Control Flow,mcq,easy,2,1
+AF1BC0197,202,Control Flow,mcq,easy,0,1
+AF1BC0197,210,Control Flow,tf,hard,1,1
+AF1BC0197,203,Control Flow,tf,easy,,0
+AF1BC0197,206,Control Flow,tf,medium,0,1
+AF1BC0197,209,Control Flow,mcq,hard,0,1
+AF1BC0197,207,Control Flow,mcq,easy,2,1
+AF1BC0197,205,Control Flow,mcq,medium,1,1
+AF1BC0197,204,Control Flow,mcq,medium,0,1
+AA0EE78B5,109,Python Basics,mcq,medium,0,1
+AA0EE78B5,107,Python Basics,tf,medium,0,0
+AA0EE78B5,105,Python Basics,tf,easy,0,1
+AA0EE78B5,102,Python Basics,mcq,easy,2,1
+AA0EE78B5,101,Python Basics,mcq,easy,1,1
+AA0EE78B5,108,Python Basics,mcq,easy,0,1
+AA0EE78B5,110,Python Basics,mcq,hard,1,1
+AA0EE78B5,103,Python Basics,mcq,easy,1,1
+AA0EE78B5,106,Python Basics,mcq,medium,1,1
+AA0EE78B5,104,Python Basics,mcq,medium,0,1
+A075B357F,209,Control Flow,mcq,hard,0,1
+A075B357F,208,Control Flow,mcq,medium,0,1
+A075B357F,205,Control Flow,mcq,medium,3,0
+A075B357F,204,Control Flow,mcq,medium,0,1
+A075B357F,207,Control Flow,mcq,easy,3,0
+A075B357F,210,Control Flow,tf,hard,0,0
+A075B357F,206,Control Flow,tf,medium,1,0
+A075B357F,203,Control Flow,tf,easy,1,0
+A075B357F,202,Control Flow,mcq,easy,0,1
+A075B357F,201,Control Flow,mcq,easy,2,1
+AFCEF7F79,501,OOP & Exceptions,mcq,easy,1,1
+AFCEF7F79,506,OOP & Exceptions,mcq,medium,0,1
+AFCEF7F79,509,OOP & Exceptions,mcq,medium,1,1
+AFCEF7F79,503,OOP & Exceptions,tf,medium,0,1
+AFCEF7F79,507,OOP & Exceptions,tf,easy,0,1
+AFCEF7F79,504,OOP & Exceptions,mcq,medium,3,0
+AFCEF7F79,510,OOP & Exceptions,tf,hard,1,0
+AFCEF7F79,508,OOP & Exceptions,mcq,hard,1,0
+AFCEF7F79,505,OOP & Exceptions,mcq,medium,,0
+AFCEF7F79,502,OOP & Exceptions,mcq,easy,1,1
+AD71462A4,203,Control Flow,tf,easy,1,0
+AD71462A4,205,Control Flow,mcq,medium,1,1
+AD71462A4,206,Control Flow,tf,medium,1,0
+AD71462A4,201,Control Flow,mcq,easy,2,1
+AD71462A4,209,Control Flow,mcq,hard,0,1
+AD71462A4,208,Control Flow,mcq,medium,1,0
+AD71462A4,207,Control Flow,mcq,easy,3,0
+AD71462A4,204,Control Flow,mcq,medium,,0
+AD71462A4,210,Control Flow,tf,hard,0,0
+AD71462A4,202,Control Flow,mcq,easy,0,1
+A693D7E4F,603,Pandas & NumPy,mcq,medium,1,0
+A693D7E4F,610,Pandas & NumPy,mcq,hard,2,0
+A693D7E4F,606,Pandas & NumPy,mcq,medium,2,0
+A693D7E4F,608,Pandas & NumPy,tf,easy,0,1
+A693D7E4F,602,Pandas & NumPy,mcq,easy,1,1
+A693D7E4F,601,Pandas & NumPy,mcq,easy,0,1
+A693D7E4F,609,Pandas & NumPy,mcq,medium,1,1
+A693D7E4F,605,Pandas & NumPy,mcq,medium,3,0
+A693D7E4F,607,Pandas & NumPy,mcq,hard,3,0
+A693D7E4F,604,Pandas & NumPy,tf,medium,1,0
+AF0F503E9,603,Pandas & NumPy,mcq,medium,0,1
+AF0F503E9,607,Pandas & NumPy,mcq,hard,2,0
+AF0F503E9,606,Pandas & NumPy,mcq,medium,3,0
+AF0F503E9,604,Pandas & NumPy,tf,medium,1,0
+AF0F503E9,609,Pandas & NumPy,mcq,medium,1,1
+AF0F503E9,602,Pandas & NumPy,mcq,easy,1,1
+AF0F503E9,610,Pandas & NumPy,mcq,hard,0,1
+AF0F503E9,605,Pandas & NumPy,mcq,medium,0,1
+AF0F503E9,608,Pandas & NumPy,tf,easy,0,1
+AF0F503E9,601,Pandas & NumPy,mcq,easy,0,1
+A246EBA63,407,Data Structures,mcq,medium,0,1
+A246EBA63,404,Data Structures,tf,easy,0,1
+A246EBA63,408,Data Structures,tf,medium,0,0
+A246EBA63,401,Data Structures,mcq,easy,2,1
+A246EBA63,406,Data Structures,mcq,medium,1,0
+A245BD50B,106,Python Basics,mcq,medium,2,0
+A245BD50B,103,Python Basics,mcq,easy,1,1
+A245BD50B,109,Python Basics,mcq,medium,3,0
+A245BD50B,105,Python Basics,tf,easy,0,1
+A245BD50B,107,Python Basics,tf,medium,1,1
+AE7B41ADE,104,Python Basics,mcq,medium,0,1
+AE7B41ADE,103,Python Basics,mcq,easy,1,1
+AE7B41ADE,108,Python Basics,mcq,easy,0,1
+AE7B41ADE,106,Python Basics,mcq,medium,1,1
+AE7B41ADE,107,Python Basics,tf,medium,1,1
+AC26C8D83,310,Functions,mcq,hard,1,0
+AC26C8D83,303,Functions,mcq,medium,1,0
+AC26C8D83,302,Functions,mcq,easy,2,1
+AC26C8D83,305,Functions,mcq,medium,0,1
+AC26C8D83,304,Functions,tf,medium,1,0
+AC26C8D83,307,Functions,mcq,hard,0,0
+AC26C8D83,309,Functions,mcq,medium,0,1
+AC26C8D83,306,Functions,mcq,medium,1,1
+AC26C8D83,301,Functions,mcq,easy,0,0
+AC26C8D83,308,Functions,tf,easy,1,0
+A47A13C0D,607,Pandas & NumPy,mcq,hard,0,0
+A47A13C0D,606,Pandas & NumPy,mcq,medium,1,1
+A47A13C0D,610,Pandas & NumPy,mcq,hard,3,0
+A47A13C0D,604,Pandas & NumPy,tf,medium,0,1
+A47A13C0D,602,Pandas & NumPy,mcq,easy,1,1
+A9A602304,305,Functions,mcq,medium,0,1
+A9A602304,310,Functions,mcq,hard,3,0
+A9A602304,304,Functions,tf,medium,1,0
+A9A602304,309,Functions,mcq,medium,3,0
+A9A602304,303,Functions,mcq,medium,0,1
+AA4D756E6,403,Data Structures,mcq,medium,3,0
+AA4D756E6,404,Data Structures,tf,easy,0,1
+AA4D756E6,408,Data Structures,tf,medium,0,0
+AA4D756E6,407,Data Structures,mcq,medium,3,0
+AA4D756E6,409,Data Structures,mcq,hard,1,1
+AA4D756E6,410,Data Structures,mcq,easy,2,1
+AA4D756E6,405,Data Structures,mcq,medium,1,1
+AA4D756E6,401,Data Structures,mcq,easy,2,1
+AA4D756E6,402,Data Structures,mcq,easy,1,1
+AA4D756E6,406,Data Structures,mcq,medium,2,1
+AADED61C1,501,OOP & Exceptions,mcq,easy,1,1
+AADED61C1,507,OOP & Exceptions,tf,easy,0,1
+AADED61C1,510,OOP & Exceptions,tf,hard,0,1
+AADED61C1,503,OOP & Exceptions,tf,medium,0,1
+AADED61C1,506,OOP & Exceptions,mcq,medium,3,0
+AADED61C1,504,OOP & Exceptions,mcq,medium,1,1
+AADED61C1,509,OOP & Exceptions,mcq,medium,1,1
+AADED61C1,508,OOP & Exceptions,mcq,hard,2,0
+AADED61C1,502,OOP & Exceptions,mcq,easy,1,1
+AADED61C1,505,OOP & Exceptions,mcq,medium,0,0
+A7B0BC5CE,201,Control Flow,mcq,easy,2,1
+A7B0BC5CE,204,Control Flow,mcq,medium,0,1
+A7B0BC5CE,208,Control Flow,mcq,medium,0,1
+A7B0BC5CE,207,Control Flow,mcq,easy,0,0
+A7B0BC5CE,202,Control Flow,mcq,easy,0,1
+A7B0BC5CE,206,Control Flow,tf,medium,0,1
+A7B0BC5CE,210,Control Flow,tf,hard,1,1
+A7B0BC5CE,209,Control Flow,mcq,hard,2,0
+A7B0BC5CE,203,Control Flow,tf,easy,0,1
+A7B0BC5CE,205,Control Flow,mcq,medium,1,1
+AE1833F1A,201,Control Flow,mcq,easy,2,1
+AE1833F1A,202,Control Flow,mcq,easy,2,0
+AE1833F1A,205,Control Flow,mcq,medium,1,1
+AE1833F1A,210,Control Flow,tf,hard,1,1
+AE1833F1A,203,Control Flow,tf,easy,0,1
+AE1833F1A,209,Control Flow,mcq,hard,2,0
+AE1833F1A,204,Control Flow,mcq,medium,3,0
+AE1833F1A,207,Control Flow,mcq,easy,0,0
+AE1833F1A,206,Control Flow,tf,medium,0,1
+AE1833F1A,208,Control Flow,mcq,medium,3,0
+A15C42530,504,OOP & Exceptions,mcq,medium,2,0
+A15C42530,102,Python Basics,mcq,easy,2,1
+A15C42530,302,Functions,mcq,easy,1,0
+A15C42530,505,OOP & Exceptions,mcq,medium,0,0
+A15C42530,506,OOP & Exceptions,mcq,medium,0,1
+A15C42530,507,OOP & Exceptions,tf,easy,0,1
+A15C42530,408,Data Structures,tf,medium,1,1
+A15C42530,403,Data Structures,mcq,medium,1,1
+A15C42530,301,Functions,mcq,easy,1,1
+A15C42530,205,Control Flow,mcq,medium,1,1
+A15C42530,508,OOP & Exceptions,mcq,hard,0,1
+A15C42530,305,Functions,mcq,medium,1,0
+A15C42530,109,Python Basics,mcq,medium,0,1
+A15C42530,603,Pandas & NumPy,mcq,medium,0,1
+A15C42530,209,Control Flow,mcq,hard,,0
+A535C58D5,407,Data Structures,mcq,medium,3,0
+A535C58D5,409,Data Structures,mcq,hard,3,0
+A535C58D5,405,Data Structures,mcq,medium,0,0
+A535C58D5,410,Data Structures,mcq,easy,2,1
+A535C58D5,406,Data Structures,mcq,medium,2,1
+A535C58D5,408,Data Structures,tf,medium,0,0
+A535C58D5,404,Data Structures,tf,easy,1,0
+A535C58D5,402,Data Structures,mcq,easy,,0
+A535C58D5,403,Data Structures,mcq,medium,3,0
+A535C58D5,401,Data Structures,mcq,easy,0,0
+AFE66555F,509,OOP & Exceptions,mcq,medium,1,1
+AFE66555F,506,OOP & Exceptions,mcq,medium,0,1
+AFE66555F,502,OOP & Exceptions,mcq,easy,1,1
+AFE66555F,504,OOP & Exceptions,mcq,medium,1,1
+AFE66555F,501,OOP & Exceptions,mcq,easy,1,1
+AFE66555F,510,OOP & Exceptions,tf,hard,1,0
+AFE66555F,508,OOP & Exceptions,mcq,hard,1,0
+AFE66555F,505,OOP & Exceptions,mcq,medium,2,0
+AFE66555F,503,OOP & Exceptions,tf,medium,0,1
+AFE66555F,507,OOP & Exceptions,tf,easy,0,1
+A0C52CD27,410,Data Structures,mcq,easy,2,1
+A0C52CD27,409,Data Structures,mcq,hard,2,0
+A0C52CD27,408,Data Structures,tf,medium,1,1
+A0C52CD27,406,Data Structures,mcq,medium,2,1
+A0C52CD27,404,Data Structures,tf,easy,0,1
+A0C52CD27,401,Data Structures,mcq,easy,2,1
+A0C52CD27,407,Data Structures,mcq,medium,0,1
+A0C52CD27,403,Data Structures,mcq,medium,1,1
+A0C52CD27,405,Data Structures,mcq,medium,2,0
+A0C52CD27,402,Data Structures,mcq,easy,1,1
+AFA4913CF,206,Control Flow,tf,medium,0,1
+AFA4913CF,405,Data Structures,mcq,medium,2,0
+AFA4913CF,507,OOP & Exceptions,tf,easy,1,0
+AFA4913CF,110,Python Basics,mcq,hard,3,0
+AFA4913CF,602,Pandas & NumPy,mcq,easy,1,1
+AFA4913CF,102,Python Basics,mcq,easy,2,1
+AFA4913CF,305,Functions,mcq,medium,2,0
+AFA4913CF,410,Data Structures,mcq,easy,0,0
+AFA4913CF,609,Pandas & NumPy,mcq,medium,3,0
+AFA4913CF,208,Control Flow,mcq,medium,,0
+AFDFA3F21,210,Control Flow,tf,hard,0,0
+AFDFA3F21,208,Control Flow,mcq,medium,0,1
+AFDFA3F21,202,Control Flow,mcq,easy,0,1
+AFDFA3F21,203,Control Flow,tf,easy,0,1
+AFDFA3F21,206,Control Flow,tf,medium,0,1
+AF56AC716,101,Python Basics,mcq,easy,1,1
+AF56AC716,109,Python Basics,mcq,medium,0,1
+AF56AC716,103,Python Basics,mcq,easy,1,1
+AF56AC716,104,Python Basics,mcq,medium,0,1
+AF56AC716,108,Python Basics,mcq,easy,3,0
+AF56AC716,110,Python Basics,mcq,hard,3,0
+AF56AC716,106,Python Basics,mcq,medium,1,1
+AF56AC716,107,Python Basics,tf,medium,0,0
+AF56AC716,105,Python Basics,tf,easy,0,1
+AF56AC716,102,Python Basics,mcq,easy,2,1
+A55A8623B,406,Data Structures,mcq,medium,2,1
+A55A8623B,402,Data Structures,mcq,easy,3,0
+A55A8623B,408,Data Structures,tf,medium,1,1
+A55A8623B,409,Data Structures,mcq,hard,0,0
+A55A8623B,404,Data Structures,tf,easy,0,1
+A55A8623B,403,Data Structures,mcq,medium,3,0
+A55A8623B,401,Data Structures,mcq,easy,2,1
+A55A8623B,410,Data Structures,mcq,easy,2,1
+A55A8623B,405,Data Structures,mcq,medium,1,1
+A55A8623B,407,Data Structures,mcq,medium,,0
+A22612B5A,310,Functions,mcq,hard,0,0
+A22612B5A,301,Functions,mcq,easy,0,0
+A22612B5A,306,Functions,mcq,medium,1,1
+A22612B5A,308,Functions,tf,easy,1,0
+A22612B5A,305,Functions,mcq,medium,1,0
+A22612B5A,304,Functions,tf,medium,0,1
+A22612B5A,309,Functions,mcq,medium,0,1
+A22612B5A,302,Functions,mcq,easy,0,0
+A22612B5A,303,Functions,mcq,medium,2,0
+A22612B5A,307,Functions,mcq,hard,0,0
+A9BDB47C7,505,OOP & Exceptions,mcq,medium,1,1
+A9BDB47C7,507,OOP & Exceptions,tf,easy,1,0
+A9BDB47C7,506,OOP & Exceptions,mcq,medium,0,1
+A9BDB47C7,502,OOP & Exceptions,mcq,easy,1,1
+A9BDB47C7,503,OOP & Exceptions,tf,medium,1,0
+A9BDB47C7,509,OOP & Exceptions,mcq,medium,2,0
+A9BDB47C7,504,OOP & Exceptions,mcq,medium,2,0
+A9BDB47C7,508,OOP & Exceptions,mcq,hard,2,0
+A9BDB47C7,501,OOP & Exceptions,mcq,easy,3,0
+A9BDB47C7,510,OOP & Exceptions,tf,hard,0,1
+AF04C2278,404,Data Structures,tf,easy,0,1
+AF04C2278,407,Data Structures,mcq,medium,0,1
+AF04C2278,405,Data Structures,mcq,medium,0,0
+AF04C2278,409,Data Structures,mcq,hard,0,0
+AF04C2278,403,Data Structures,mcq,medium,2,0
+AF04C2278,402,Data Structures,mcq,easy,1,1
+AF04C2278,406,Data Structures,mcq,medium,3,0
+AF04C2278,410,Data Structures,mcq,easy,2,1
+AF04C2278,408,Data Structures,tf,medium,0,0
+AF04C2278,401,Data Structures,mcq,easy,1,0
+A38244F5C,405,Data Structures,mcq,medium,3,0
+A38244F5C,410,Data Structures,mcq,easy,2,1
+A38244F5C,404,Data Structures,tf,easy,1,0
+A38244F5C,406,Data Structures,mcq,medium,,0
+A38244F5C,408,Data Structures,tf,medium,0,0
+A38244F5C,409,Data Structures,mcq,hard,0,0
+A38244F5C,407,Data Structures,mcq,medium,3,0
+A38244F5C,401,Data Structures,mcq,easy,2,1
+A38244F5C,402,Data Structures,mcq,easy,3,0
+A38244F5C,403,Data Structures,mcq,medium,1,1
+AC379AD54,110,Python Basics,mcq,hard,1,1
+AC379AD54,103,Python Basics,mcq,easy,1,1
+AC379AD54,105,Python Basics,tf,easy,,0
+AC379AD54,101,Python Basics,mcq,easy,1,1
+AC379AD54,108,Python Basics,mcq,easy,0,1
+A6C36256D,505,OOP & Exceptions,mcq,medium,2,0
+A6C36256D,510,OOP & Exceptions,tf,hard,1,0
+A6C36256D,504,OOP & Exceptions,mcq,medium,3,0
+A6C36256D,508,OOP & Exceptions,mcq,hard,2,0
+A6C36256D,501,OOP & Exceptions,mcq,easy,3,0
+A6C36256D,502,OOP & Exceptions,mcq,easy,1,1
+A6C36256D,506,OOP & Exceptions,mcq,medium,0,1
+A6C36256D,503,OOP & Exceptions,tf,medium,1,0
+A6C36256D,507,OOP & Exceptions,tf,easy,0,1
+A6C36256D,509,OOP & Exceptions,mcq,medium,3,0
+A18416E9B,503,OOP & Exceptions,tf,medium,0,1
+A18416E9B,501,OOP & Exceptions,mcq,easy,1,1
+A18416E9B,509,OOP & Exceptions,mcq,medium,1,1
+A18416E9B,510,OOP & Exceptions,tf,hard,1,0
+A18416E9B,508,OOP & Exceptions,mcq,hard,0,1
+AE1D391A1,103,Python Basics,mcq,easy,1,1
+AE1D391A1,201,Control Flow,mcq,easy,2,1
+AE1D391A1,603,Pandas & NumPy,mcq,medium,0,1
+AE1D391A1,307,Functions,mcq,hard,2,0
+AE1D391A1,105,Python Basics,tf,easy,0,1
+A8950916E,208,Control Flow,mcq,medium,0,1
+A8950916E,204,Control Flow,mcq,medium,0,1
+A8950916E,210,Control Flow,tf,hard,1,1
+A8950916E,207,Control Flow,mcq,easy,2,1
+A8950916E,202,Control Flow,mcq,easy,0,1
+A8950916E,206,Control Flow,tf,medium,0,1
+A8950916E,205,Control Flow,mcq,medium,1,1
+A8950916E,203,Control Flow,tf,easy,,0
+A8950916E,201,Control Flow,mcq,easy,2,1
+A8950916E,209,Control Flow,mcq,hard,0,1
+A1CFD997F,209,Control Flow,mcq,hard,2,0
+A1CFD997F,208,Control Flow,mcq,medium,0,1
+A1CFD997F,203,Control Flow,tf,easy,0,1
+A1CFD997F,207,Control Flow,mcq,easy,2,1
+A1CFD997F,205,Control Flow,mcq,medium,1,1
+A1CFD997F,201,Control Flow,mcq,easy,2,1
+A1CFD997F,202,Control Flow,mcq,easy,0,1
+A1CFD997F,204,Control Flow,mcq,medium,0,1
+A1CFD997F,210,Control Flow,tf,hard,0,0
+A1CFD997F,206,Control Flow,tf,medium,0,1
+A1C3221ED,501,OOP & Exceptions,mcq,easy,2,0
+A1C3221ED,505,OOP & Exceptions,mcq,medium,3,0
+A1C3221ED,509,OOP & Exceptions,mcq,medium,3,0
+A1C3221ED,503,OOP & Exceptions,tf,medium,0,1
+A1C3221ED,510,OOP & Exceptions,tf,hard,1,0
+A1C3221ED,507,OOP & Exceptions,tf,easy,1,0
+A1C3221ED,504,OOP & Exceptions,mcq,medium,2,0
+A1C3221ED,506,OOP & Exceptions,mcq,medium,3,0
+A1C3221ED,502,OOP & Exceptions,mcq,easy,1,1
+A1C3221ED,508,OOP & Exceptions,mcq,hard,1,0
+A4514F507,608,Pandas & NumPy,tf,easy,,0
+A4514F507,308,Functions,tf,easy,0,1
+A4514F507,404,Data Structures,tf,easy,0,1
+A4514F507,202,Control Flow,mcq,easy,0,1
+A4514F507,503,OOP & Exceptions,tf,medium,0,1
+AC85739BC,302,Functions,mcq,easy,2,1
+AC85739BC,307,Functions,mcq,hard,0,0
+AC85739BC,308,Functions,tf,easy,0,1
+AC85739BC,309,Functions,mcq,medium,0,1
+AC85739BC,310,Functions,mcq,hard,3,0
+AC85739BC,306,Functions,mcq,medium,0,0
+AC85739BC,305,Functions,mcq,medium,0,1
+AC85739BC,301,Functions,mcq,easy,1,1
+AC85739BC,304,Functions,tf,medium,1,0
+AC85739BC,303,Functions,mcq,medium,0,1
+A19C1FF7B,208,Control Flow,mcq,medium,0,1
+A19C1FF7B,209,Control Flow,mcq,hard,3,0
+A19C1FF7B,205,Control Flow,mcq,medium,1,1
+A19C1FF7B,207,Control Flow,mcq,easy,2,1
+A19C1FF7B,203,Control Flow,tf,easy,0,1
+A19C1FF7B,201,Control Flow,mcq,easy,3,0
+A19C1FF7B,204,Control Flow,mcq,medium,0,1
+A19C1FF7B,210,Control Flow,tf,hard,1,1
+A19C1FF7B,206,Control Flow,tf,medium,0,1
+A19C1FF7B,202,Control Flow,mcq,easy,0,1
+A7D182421,602,Pandas & NumPy,mcq,easy,3,0
+A7D182421,605,Pandas & NumPy,mcq,medium,3,0
+A7D182421,610,Pandas & NumPy,mcq,hard,1,0
+A7D182421,608,Pandas & NumPy,tf,easy,1,0
+A7D182421,604,Pandas & NumPy,tf,medium,0,1
+A7D182421,601,Pandas & NumPy,mcq,easy,2,0
+A7D182421,609,Pandas & NumPy,mcq,medium,2,0
+A7D182421,606,Pandas & NumPy,mcq,medium,1,1
+A7D182421,603,Pandas & NumPy,mcq,medium,3,0
+A7D182421,607,Pandas & NumPy,mcq,hard,0,0
+AB5753679,405,Data Structures,mcq,medium,1,1
+AB5753679,406,Data Structures,mcq,medium,2,1
+AB5753679,404,Data Structures,tf,easy,0,1
+AB5753679,401,Data Structures,mcq,easy,2,1
+AB5753679,402,Data Structures,mcq,easy,1,1
+AB5753679,410,Data Structures,mcq,easy,2,1
+AB5753679,403,Data Structures,mcq,medium,1,1
+AB5753679,407,Data Structures,mcq,medium,0,1
+AB5753679,408,Data Structures,tf,medium,0,0
+AB5753679,409,Data Structures,mcq,hard,3,0
+A43080761,309,Functions,mcq,medium,0,1
+A43080761,302,Functions,mcq,easy,0,0
+A43080761,310,Functions,mcq,hard,2,1
+A43080761,304,Functions,tf,medium,0,1
+A43080761,306,Functions,mcq,medium,1,1
+A43080761,305,Functions,mcq,medium,0,1
+A43080761,308,Functions,tf,easy,0,1
+A43080761,303,Functions,mcq,medium,2,0
+A43080761,301,Functions,mcq,easy,1,1
+A43080761,307,Functions,mcq,hard,3,0
+A40A45BCD,307,Functions,mcq,hard,1,1
+A40A45BCD,103,Python Basics,mcq,easy,1,1
+A40A45BCD,601,Pandas & NumPy,mcq,easy,0,1
+A40A45BCD,207,Control Flow,mcq,easy,2,1
+A40A45BCD,510,OOP & Exceptions,tf,hard,1,0
+AF7E0792F,501,OOP & Exceptions,mcq,easy,,0
+AF7E0792F,507,OOP & Exceptions,tf,easy,,0
+AF7E0792F,508,OOP & Exceptions,mcq,hard,3,0
+AF7E0792F,510,OOP & Exceptions,tf,hard,0,1
+AF7E0792F,506,OOP & Exceptions,mcq,medium,0,1
+AF7E0792F,509,OOP & Exceptions,mcq,medium,1,1
+AF7E0792F,504,OOP & Exceptions,mcq,medium,1,1
+AF7E0792F,505,OOP & Exceptions,mcq,medium,3,0
+AF7E0792F,502,OOP & Exceptions,mcq,easy,1,1
+AF7E0792F,503,OOP & Exceptions,tf,medium,0,1
+AB465B444,207,Control Flow,mcq,easy,2,1
+AB465B444,201,Control Flow,mcq,easy,2,1
+AB465B444,208,Control Flow,mcq,medium,3,0
+AB465B444,205,Control Flow,mcq,medium,2,0
+AB465B444,203,Control Flow,tf,easy,1,0
+AB465B444,210,Control Flow,tf,hard,0,0
+AB465B444,209,Control Flow,mcq,hard,0,1
+AB465B444,202,Control Flow,mcq,easy,0,1
+AB465B444,206,Control Flow,tf,medium,0,1
+AB465B444,204,Control Flow,mcq,medium,0,1
+AA5905641,504,OOP & Exceptions,mcq,medium,2,0
+AA5905641,507,OOP & Exceptions,tf,easy,,0
+AA5905641,501,OOP & Exceptions,mcq,easy,3,0
+AA5905641,502,OOP & Exceptions,mcq,easy,1,1
+AA5905641,505,OOP & Exceptions,mcq,medium,0,0
+AE54F03BE,502,OOP & Exceptions,mcq,easy,3,0
+AE54F03BE,506,OOP & Exceptions,mcq,medium,3,0
+AE54F03BE,403,Data Structures,mcq,medium,2,0
+AE54F03BE,108,Python Basics,mcq,easy,3,0
+AE54F03BE,604,Pandas & NumPy,tf,medium,0,1
+AE54F03BE,309,Functions,mcq,medium,2,0
+AE54F03BE,110,Python Basics,mcq,hard,3,0
+AE54F03BE,402,Data Structures,mcq,easy,1,1
+AE54F03BE,306,Functions,mcq,medium,0,0
+AE54F03BE,503,OOP & Exceptions,tf,medium,1,0
+AE54F03BE,302,Functions,mcq,easy,0,0
+AE54F03BE,605,Pandas & NumPy,mcq,medium,3,0
+AE54F03BE,602,Pandas & NumPy,mcq,easy,1,1
+AE54F03BE,507,OOP & Exceptions,tf,easy,0,1
+AE54F03BE,301,Functions,mcq,easy,1,1
+A1A56D0AB,306,Functions,mcq,medium,1,1
+A1A56D0AB,309,Functions,mcq,medium,0,1
+A1A56D0AB,302,Functions,mcq,easy,2,1
+A1A56D0AB,307,Functions,mcq,hard,2,0
+A1A56D0AB,303,Functions,mcq,medium,0,1
+A0201FE0C,303,Functions,mcq,medium,0,1
+A0201FE0C,310,Functions,mcq,hard,1,0
+A0201FE0C,302,Functions,mcq,easy,2,1
+A0201FE0C,308,Functions,tf,easy,0,1
+A0201FE0C,309,Functions,mcq,medium,3,0
+A0201FE0C,307,Functions,mcq,hard,2,0
+A0201FE0C,304,Functions,tf,medium,,0
+A0201FE0C,306,Functions,mcq,medium,2,0
+A0201FE0C,305,Functions,mcq,medium,0,1
+A0201FE0C,301,Functions,mcq,easy,3,0
+A734C6AAD,504,OOP & Exceptions,mcq,medium,,0
+A734C6AAD,607,Pandas & NumPy,mcq,hard,1,1
+A734C6AAD,405,Data Structures,mcq,medium,2,0
+A734C6AAD,107,Python Basics,tf,medium,1,1
+A734C6AAD,404,Data Structures,tf,easy,0,1
+A734C6AAD,203,Control Flow,tf,easy,0,1
+A734C6AAD,101,Python Basics,mcq,easy,1,1
+A734C6AAD,210,Control Flow,tf,hard,1,1
+A734C6AAD,306,Functions,mcq,medium,1,1
+A734C6AAD,509,OOP & Exceptions,mcq,medium,0,0
+A7910F7B6,101,Python Basics,mcq,easy,1,1
+A7910F7B6,107,Python Basics,tf,medium,0,0
+A7910F7B6,105,Python Basics,tf,easy,0,1
+A7910F7B6,104,Python Basics,mcq,medium,2,0
+A7910F7B6,103,Python Basics,mcq,easy,1,1
+A7910F7B6,102,Python Basics,mcq,easy,2,1
+A7910F7B6,109,Python Basics,mcq,medium,3,0
+A7910F7B6,108,Python Basics,mcq,easy,0,1
+A7910F7B6,110,Python Basics,mcq,hard,0,0
+A7910F7B6,106,Python Basics,mcq,medium,1,1
+A618A1E3C,409,Data Structures,mcq,hard,2,0
+A618A1E3C,401,Data Structures,mcq,easy,2,1
+A618A1E3C,407,Data Structures,mcq,medium,1,0
+A618A1E3C,406,Data Structures,mcq,medium,2,1
+A618A1E3C,405,Data Structures,mcq,medium,1,1
+AB48B984E,501,OOP & Exceptions,mcq,easy,2,0
+AB48B984E,508,OOP & Exceptions,mcq,hard,2,0
+AB48B984E,506,OOP & Exceptions,mcq,medium,0,1
+AB48B984E,507,OOP & Exceptions,tf,easy,0,1
+AB48B984E,509,OOP & Exceptions,mcq,medium,1,1
+AEDE0C659,601,Pandas & NumPy,mcq,easy,0,1
+AEDE0C659,607,Pandas & NumPy,mcq,hard,0,0
+AEDE0C659,609,Pandas & NumPy,mcq,medium,2,0
+AEDE0C659,608,Pandas & NumPy,tf,easy,0,1
+AEDE0C659,610,Pandas & NumPy,mcq,hard,3,0
+AEDE0C659,602,Pandas & NumPy,mcq,easy,1,1
+AEDE0C659,604,Pandas & NumPy,tf,medium,1,0
+AEDE0C659,603,Pandas & NumPy,mcq,medium,0,1
+AEDE0C659,605,Pandas & NumPy,mcq,medium,3,0
+AEDE0C659,606,Pandas & NumPy,mcq,medium,1,1
+A089881A2,608,Pandas & NumPy,tf,easy,0,1
+A089881A2,607,Pandas & NumPy,mcq,hard,1,1
+A089881A2,609,Pandas & NumPy,mcq,medium,1,1
+A089881A2,606,Pandas & NumPy,mcq,medium,,0
+A089881A2,601,Pandas & NumPy,mcq,easy,2,0
+A089881A2,603,Pandas & NumPy,mcq,medium,0,1
+A089881A2,605,Pandas & NumPy,mcq,medium,0,1
+A089881A2,602,Pandas & NumPy,mcq,easy,1,1
+A089881A2,610,Pandas & NumPy,mcq,hard,3,0
+A089881A2,604,Pandas & NumPy,tf,medium,0,1
+A8DAB91B7,106,Python Basics,mcq,medium,3,0
+A8DAB91B7,103,Python Basics,mcq,easy,1,1
+A8DAB91B7,107,Python Basics,tf,medium,1,1
+A8DAB91B7,102,Python Basics,mcq,easy,2,1
+A8DAB91B7,109,Python Basics,mcq,medium,0,1
+A8DAB91B7,108,Python Basics,mcq,easy,0,1
+A8DAB91B7,105,Python Basics,tf,easy,0,1
+A8DAB91B7,104,Python Basics,mcq,medium,0,1
+A8DAB91B7,101,Python Basics,mcq,easy,0,0
+A8DAB91B7,110,Python Basics,mcq,hard,,0
+A896D934A,404,Data Structures,tf,easy,0,1
+A896D934A,409,Data Structures,mcq,hard,1,1
+A896D934A,401,Data Structures,mcq,easy,2,1
+A896D934A,410,Data Structures,mcq,easy,2,1
+A896D934A,406,Data Structures,mcq,medium,2,1
+A896D934A,407,Data Structures,mcq,medium,3,0
+A896D934A,402,Data Structures,mcq,easy,1,1
+A896D934A,408,Data Structures,tf,medium,0,0
+A896D934A,403,Data Structures,mcq,medium,1,1
+A896D934A,405,Data Structures,mcq,medium,2,0
+A115D67E9,309,Functions,mcq,medium,0,1
+A115D67E9,310,Functions,mcq,hard,0,0
+A115D67E9,305,Functions,mcq,medium,1,0
+A115D67E9,303,Functions,mcq,medium,0,1
+A115D67E9,307,Functions,mcq,hard,1,1
+A115D67E9,302,Functions,mcq,easy,2,1
+A115D67E9,304,Functions,tf,medium,1,0
+A115D67E9,306,Functions,mcq,medium,3,0
+A115D67E9,308,Functions,tf,easy,,0
+A115D67E9,301,Functions,mcq,easy,1,1
+A68009009,507,OOP & Exceptions,tf,easy,0,1
+A68009009,502,OOP & Exceptions,mcq,easy,,0
+A68009009,503,OOP & Exceptions,tf,medium,0,1
+A68009009,508,OOP & Exceptions,mcq,hard,3,0
+A68009009,501,OOP & Exceptions,mcq,easy,0,0
+AE74807DD,605,Pandas & NumPy,mcq,medium,1,0
+AE74807DD,608,Pandas & NumPy,tf,easy,0,1
+AE74807DD,606,Pandas & NumPy,mcq,medium,3,0
+AE74807DD,607,Pandas & NumPy,mcq,hard,0,0
+AE74807DD,602,Pandas & NumPy,mcq,easy,1,1
+A2A0A81AF,106,Python Basics,mcq,medium,1,1
+A2A0A81AF,108,Python Basics,mcq,easy,0,1
+A2A0A81AF,107,Python Basics,tf,medium,0,0
+A2A0A81AF,104,Python Basics,mcq,medium,0,1
+A2A0A81AF,110,Python Basics,mcq,hard,3,0
+A2A0A81AF,101,Python Basics,mcq,easy,1,1
+A2A0A81AF,109,Python Basics,mcq,medium,0,1
+A2A0A81AF,105,Python Basics,tf,easy,0,1
+A2A0A81AF,103,Python Basics,mcq,easy,1,1
+A2A0A81AF,102,Python Basics,mcq,easy,0,0
+A02C8D9F0,407,Data Structures,mcq,medium,2,0
+A02C8D9F0,406,Data Structures,mcq,medium,2,1
+A02C8D9F0,408,Data Structures,tf,medium,,0
+A02C8D9F0,405,Data Structures,mcq,medium,1,1
+A02C8D9F0,410,Data Structures,mcq,easy,1,0
+A02C8D9F0,409,Data Structures,mcq,hard,1,1
+A02C8D9F0,401,Data Structures,mcq,easy,2,1
+A02C8D9F0,403,Data Structures,mcq,medium,3,0
+A02C8D9F0,404,Data Structures,tf,easy,0,1
+A02C8D9F0,402,Data Structures,mcq,easy,1,1
+A8F875AC4,108,Python Basics,mcq,easy,0,1
+A8F875AC4,107,Python Basics,tf,medium,1,1
+A8F875AC4,104,Python Basics,mcq,medium,0,1
+A8F875AC4,101,Python Basics,mcq,easy,1,1
+A8F875AC4,105,Python Basics,tf,easy,0,1
+A8F875AC4,106,Python Basics,mcq,medium,1,1
+A8F875AC4,102,Python Basics,mcq,easy,2,1
+A8F875AC4,109,Python Basics,mcq,medium,0,1
+A8F875AC4,110,Python Basics,mcq,hard,1,1
+A8F875AC4,103,Python Basics,mcq,easy,1,1
+A4623B7C0,203,Control Flow,tf,easy,0,1
+A4623B7C0,210,Control Flow,tf,hard,0,0
+A4623B7C0,205,Control Flow,mcq,medium,1,1
+A4623B7C0,209,Control Flow,mcq,hard,3,0
+A4623B7C0,201,Control Flow,mcq,easy,2,1
+A8E386B50,307,Functions,mcq,hard,1,1
+A8E386B50,301,Functions,mcq,easy,,0
+A8E386B50,306,Functions,mcq,medium,,0
+A8E386B50,303,Functions,mcq,medium,0,1
+A8E386B50,302,Functions,mcq,easy,2,1
+A8187F84D,202,Control Flow,mcq,easy,0,1
+A8187F84D,201,Control Flow,mcq,easy,2,1
+A8187F84D,204,Control Flow,mcq,medium,0,1
+A8187F84D,206,Control Flow,tf,medium,0,1
+A8187F84D,203,Control Flow,tf,easy,0,1
+A8187F84D,210,Control Flow,tf,hard,0,0
+A8187F84D,205,Control Flow,mcq,medium,0,0
+A8187F84D,207,Control Flow,mcq,easy,2,1
+A8187F84D,208,Control Flow,mcq,medium,1,0
+A8187F84D,209,Control Flow,mcq,hard,0,1
+A98EDA480,607,Pandas & NumPy,mcq,hard,3,0
+A98EDA480,608,Pandas & NumPy,tf,easy,0,1
+A98EDA480,606,Pandas & NumPy,mcq,medium,1,1
+A98EDA480,609,Pandas & NumPy,mcq,medium,3,0
+A98EDA480,605,Pandas & NumPy,mcq,medium,3,0
+A98EDA480,601,Pandas & NumPy,mcq,easy,1,0
+A98EDA480,602,Pandas & NumPy,mcq,easy,1,1
+A98EDA480,603,Pandas & NumPy,mcq,medium,0,1
+A98EDA480,604,Pandas & NumPy,tf,medium,0,1
+A98EDA480,610,Pandas & NumPy,mcq,hard,2,0
+A2021D724,604,Pandas & NumPy,tf,medium,1,0
+A2021D724,606,Pandas & NumPy,mcq,medium,2,0
+A2021D724,608,Pandas & NumPy,tf,easy,1,0
+A2021D724,610,Pandas & NumPy,mcq,hard,2,0
+A2021D724,602,Pandas & NumPy,mcq,easy,1,1
+A2021D724,609,Pandas & NumPy,mcq,medium,1,1
+A2021D724,605,Pandas & NumPy,mcq,medium,2,0
+A2021D724,607,Pandas & NumPy,mcq,hard,2,0
+A2021D724,603,Pandas & NumPy,mcq,medium,0,1
+A2021D724,601,Pandas & NumPy,mcq,easy,0,1
+AB546ED08,605,Pandas & NumPy,mcq,medium,0,1
+AB546ED08,604,Pandas & NumPy,tf,medium,0,1
+AB546ED08,601,Pandas & NumPy,mcq,easy,0,1
+AB546ED08,602,Pandas & NumPy,mcq,easy,1,1
+AB546ED08,603,Pandas & NumPy,mcq,medium,0,1
+AB546ED08,607,Pandas & NumPy,mcq,hard,1,1
+AB546ED08,609,Pandas & NumPy,mcq,medium,2,0
+AB546ED08,610,Pandas & NumPy,mcq,hard,0,1
+AB546ED08,606,Pandas & NumPy,mcq,medium,1,1
+AB546ED08,608,Pandas & NumPy,tf,easy,0,1
+A05899A21,404,Data Structures,tf,easy,0,1
+A05899A21,405,Data Structures,mcq,medium,3,0
+A05899A21,402,Data Structures,mcq,easy,3,0
+A05899A21,410,Data Structures,mcq,easy,2,1
+A05899A21,403,Data Structures,mcq,medium,1,1
+A05899A21,401,Data Structures,mcq,easy,,0
+A05899A21,407,Data Structures,mcq,medium,0,1
+A05899A21,409,Data Structures,mcq,hard,1,1
+A05899A21,406,Data Structures,mcq,medium,,0
+A05899A21,408,Data Structures,tf,medium,1,1
+A19C7C960,506,OOP & Exceptions,mcq,medium,0,1
+A19C7C960,509,OOP & Exceptions,mcq,medium,0,0
+A19C7C960,501,OOP & Exceptions,mcq,easy,2,0
+A19C7C960,508,OOP & Exceptions,mcq,hard,2,0
+A19C7C960,505,OOP & Exceptions,mcq,medium,1,1
+A19C7C960,503,OOP & Exceptions,tf,medium,0,1
+A19C7C960,502,OOP & Exceptions,mcq,easy,1,1
+A19C7C960,504,OOP & Exceptions,mcq,medium,1,1
+A19C7C960,510,OOP & Exceptions,tf,hard,1,0
+A19C7C960,507,OOP & Exceptions,tf,easy,0,1
+A1A4827D2,206,Control Flow,tf,medium,0,1
+A1A4827D2,210,Control Flow,tf,hard,0,0
+A1A4827D2,205,Control Flow,mcq,medium,1,1
+A1A4827D2,201,Control Flow,mcq,easy,2,1
+A1A4827D2,208,Control Flow,mcq,medium,1,0
+A1B0DE4A9,310,Functions,mcq,hard,1,0
+A1B0DE4A9,306,Functions,mcq,medium,1,1
+A1B0DE4A9,308,Functions,tf,easy,0,1
+A1B0DE4A9,305,Functions,mcq,medium,0,1
+A1B0DE4A9,304,Functions,tf,medium,0,1
+A1B0DE4A9,303,Functions,mcq,medium,0,1
+A1B0DE4A9,307,Functions,mcq,hard,3,0
+A1B0DE4A9,301,Functions,mcq,easy,1,1
+A1B0DE4A9,302,Functions,mcq,easy,2,1
+A1B0DE4A9,309,Functions,mcq,medium,0,1
+AF940CA15,205,Control Flow,mcq,medium,1,1
+AF940CA15,207,Control Flow,mcq,easy,2,1
+AF940CA15,204,Control Flow,mcq,medium,0,1
+AF940CA15,206,Control Flow,tf,medium,0,1
+AF940CA15,208,Control Flow,mcq,medium,0,1
+AF940CA15,201,Control Flow,mcq,easy,2,1
+AF940CA15,210,Control Flow,tf,hard,0,0
+AF940CA15,203,Control Flow,tf,easy,0,1
+AF940CA15,202,Control Flow,mcq,easy,0,1
+AF940CA15,209,Control Flow,mcq,hard,3,0
+A70A2AA9B,404,Data Structures,tf,easy,0,1
+A70A2AA9B,410,Data Structures,mcq,easy,2,1
+A70A2AA9B,406,Data Structures,mcq,medium,2,1
+A70A2AA9B,407,Data Structures,mcq,medium,0,1
+A70A2AA9B,408,Data Structures,tf,medium,1,1
+A70A2AA9B,403,Data Structures,mcq,medium,0,0
+A70A2AA9B,401,Data Structures,mcq,easy,2,1
+A70A2AA9B,402,Data Structures,mcq,easy,1,1
+A70A2AA9B,405,Data Structures,mcq,medium,3,0
+A70A2AA9B,409,Data Structures,mcq,hard,3,0
+A7AFA7A8A,305,Functions,mcq,medium,,0
+A7AFA7A8A,307,Functions,mcq,hard,1,1
+A7AFA7A8A,302,Functions,mcq,easy,2,1
+A7AFA7A8A,306,Functions,mcq,medium,1,1
+A7AFA7A8A,308,Functions,tf,easy,0,1
+A7AFA7A8A,301,Functions,mcq,easy,1,1
+A7AFA7A8A,304,Functions,tf,medium,0,1
+A7AFA7A8A,303,Functions,mcq,medium,1,0
+A7AFA7A8A,309,Functions,mcq,medium,0,1
+A7AFA7A8A,310,Functions,mcq,hard,2,1
+AE40E0BD5,204,Control Flow,mcq,medium,0,1
+AE40E0BD5,208,Control Flow,mcq,medium,3,0
+AE40E0BD5,209,Control Flow,mcq,hard,0,1
+AE40E0BD5,201,Control Flow,mcq,easy,,0
+AE40E0BD5,205,Control Flow,mcq,medium,3,0
+AE40E0BD5,203,Control Flow,tf,easy,1,0
+AE40E0BD5,207,Control Flow,mcq,easy,2,1
+AE40E0BD5,210,Control Flow,tf,hard,0,0
+AE40E0BD5,202,Control Flow,mcq,easy,0,1
+AE40E0BD5,206,Control Flow,tf,medium,1,0
+AB272ECC4,601,Pandas & NumPy,mcq,easy,0,1
+AB272ECC4,606,Pandas & NumPy,mcq,medium,1,1
+AB272ECC4,608,Pandas & NumPy,tf,easy,0,1
+AB272ECC4,602,Pandas & NumPy,mcq,easy,1,1
+AB272ECC4,605,Pandas & NumPy,mcq,medium,0,1
+AB272ECC4,603,Pandas & NumPy,mcq,medium,0,1
+AB272ECC4,609,Pandas & NumPy,mcq,medium,1,1
+AB272ECC4,610,Pandas & NumPy,mcq,hard,0,1
+AB272ECC4,604,Pandas & NumPy,tf,medium,1,0
+AB272ECC4,607,Pandas & NumPy,mcq,hard,1,1
+A3F6947CA,209,Control Flow,mcq,hard,0,1
+A3F6947CA,203,Control Flow,tf,easy,0,1
+A3F6947CA,202,Control Flow,mcq,easy,0,1
+A3F6947CA,207,Control Flow,mcq,easy,2,1
+A3F6947CA,210,Control Flow,tf,hard,0,0
+A3F6947CA,201,Control Flow,mcq,easy,2,1
+A3F6947CA,204,Control Flow,mcq,medium,,0
+A3F6947CA,205,Control Flow,mcq,medium,0,0
+A3F6947CA,208,Control Flow,mcq,medium,0,1
+A3F6947CA,206,Control Flow,tf,medium,0,1
+A5080DF88,502,OOP & Exceptions,mcq,easy,1,1
+A5080DF88,505,OOP & Exceptions,mcq,medium,1,1
+A5080DF88,506,OOP & Exceptions,mcq,medium,2,0
+A5080DF88,504,OOP & Exceptions,mcq,medium,1,1
+A5080DF88,501,OOP & Exceptions,mcq,easy,1,1
+A2A103A0D,401,Data Structures,mcq,easy,2,1
+A2A103A0D,406,Data Structures,mcq,medium,2,1
+A2A103A0D,403,Data Structures,mcq,medium,1,1
+A2A103A0D,408,Data Structures,tf,medium,0,0
+A2A103A0D,405,Data Structures,mcq,medium,1,1
+A2A103A0D,409,Data Structures,mcq,hard,1,1
+A2A103A0D,402,Data Structures,mcq,easy,1,1
+A2A103A0D,404,Data Structures,tf,easy,0,1
+A2A103A0D,407,Data Structures,mcq,medium,0,1
+A2A103A0D,410,Data Structures,mcq,easy,2,1
+A2E85ECF7,310,Functions,mcq,hard,2,1
+A2E85ECF7,309,Functions,mcq,medium,1,0
+A2E85ECF7,307,Functions,mcq,hard,0,0
+A2E85ECF7,301,Functions,mcq,easy,1,1
+A2E85ECF7,308,Functions,tf,easy,1,0
+AA2E6D9A2,610,Pandas & NumPy,mcq,hard,0,1
+AA2E6D9A2,606,Pandas & NumPy,mcq,medium,1,1
+AA2E6D9A2,607,Pandas & NumPy,mcq,hard,0,0
+AA2E6D9A2,605,Pandas & NumPy,mcq,medium,3,0
+AA2E6D9A2,604,Pandas & NumPy,tf,medium,1,0
+AA2E6D9A2,609,Pandas & NumPy,mcq,medium,1,1
+AA2E6D9A2,608,Pandas & NumPy,tf,easy,0,1
+AA2E6D9A2,603,Pandas & NumPy,mcq,medium,0,1
+AA2E6D9A2,602,Pandas & NumPy,mcq,easy,1,1
+AA2E6D9A2,601,Pandas & NumPy,mcq,easy,0,1
+AD216BFD8,607,Pandas & NumPy,mcq,hard,2,0
+AD216BFD8,604,Pandas & NumPy,tf,medium,0,1
+AD216BFD8,605,Pandas & NumPy,mcq,medium,2,0
+AD216BFD8,602,Pandas & NumPy,mcq,easy,3,0
+AD216BFD8,601,Pandas & NumPy,mcq,easy,0,1
+AD216BFD8,606,Pandas & NumPy,mcq,medium,0,0
+AD216BFD8,603,Pandas & NumPy,mcq,medium,0,1
+AD216BFD8,609,Pandas & NumPy,mcq,medium,3,0
+AD216BFD8,610,Pandas & NumPy,mcq,hard,3,0
+AD216BFD8,608,Pandas & NumPy,tf,easy,1,0
+A907E7A2D,301,Functions,mcq,easy,1,1
+A618A1E3C,407,Data Structures,mcq,medium,1,0
+A3CBBC44C,402,Data Structures,mcq,easy,1,1
+A907E7A2D,310,Functions,mcq,hard,2,1
+A40A45BCD,601,Pandas & NumPy,mcq,easy,0,1
+AF56AC716,106,Python Basics,mcq,medium,1,1
+A8DAB91B7,104,Python Basics,mcq,medium,0,1
+A55A8623B,407,Data Structures,mcq,medium,,0
+AB465B444,210,Control Flow,tf,hard,0,0
+AC52429A6,206,Control Flow,tf,medium,0,1

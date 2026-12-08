@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Analytics{% endblock %}
+{% block content %}
+{% set s = out.stats %}{% set r = out.report %}
+<div class="page-head">
+  <div>
+    <div class="eyebrow">Unit 4 · Pandas · NumPy · Seaborn</div>
+    <h1 style="font-size:46px">Class analytics</h1>
+    <p class="muted">Recomputed from <code>results.csv</code> and <code>answers.csv</code> every time this page opens.</p>
+  </div>
+  <a class="btn btn-ghost" href="{{ url_for('insights_file') }}" target="_blank">Open insights.txt ↗</a>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi"><b>{{ s.attempts }}</b><span>Attempts</span></div>
+  <div class="kpi"><b>{{ '%.1f'|format(s.mean) }}%</b><span>Mean score</span></div>
+  <div class="kpi"><b>{{ '%.0f'|format(s.median) }}%</b><span>Median</span></div>
+  <div class="kpi"><b>±{{ '%.1f'|format(s.std) }}</b><span>Std deviation</span></div>
+  <div class="kpi good"><b>{{ '%.0f'|format(s.pass_rate) }}%</b><span>Pass rate ≥40</span></div>
+</div>
+<div class="clean-note">
+  <b>Cleaning:</b> {{ r.raw_attempts }} raw rows → {{ r.clean_attempts }} clean attempts.
+  Removed {{ r.duplicate_attempts }} duplicate attempts and {{ r.duplicate_answers }} duplicate answers;
+  filled {{ r.missing_names }} missing names (looked up by roll number) and {{ r.missing_times }} missing times (median time per question).
+</div>
+
+<div class="charts">
+  {% for title, file in out.charts %}
+  <figure class="card"><img src="{{ url_for('static', filename='charts/' + file) }}?v={{ version }}" alt="{{ title }}"><figcaption>{{ loop.index }}. {{ title }}</figcaption></figure>
+  {% endfor %}
+</div>
+
+<div class="two-col">
+  <div class="card">
+    <h3>Weak areas</h3>
+    <p class="muted" style="margin:4px 0 16px;font-size:14px">% of answers correct per topic (groupby)</p>
+    <div class="bars">
+      {% for t in topics %}
+      <div class="bar-row"><span>{{ t.topic }}</span><div class="bar-track"><i class="{{ 'low' if loop.first }}" style="width: {{ t.accuracy }}%"></i></div><span class="muted">{{ '%.0f'|format(t.accuracy) }}%</span></div>
+      {% endfor %}
+    </div>
+    <h3 style="margin-top:28px">Hardest questions</h3>
+    <ul class="hard-list">
+      {% for h in hardest %}
+      <li><b>{{ '%.0f'|format(h.accuracy) }}%</b><span><span class="muted">Q{{ h.question_id }} · {{ h.topic }}</span><br>{{ h.text }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Insights summary</h3>
+    <p class="muted" style="margin:4px 0 0;font-size:14px">Written to <code>reports/insights.txt</code></p>
+    <pre class="insights">{{ out.insights }}</pre>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Take a test{% endblock %}
+{% block content %}
+<section class="hero">
+  <div>
+    <div class="eyebrow">CSE101 · Quiz Engine + Result Analyzer</div>
+    <h1>Test yourself,<br><em>one question</em> at a time.</h1>
+    <p class="lede">Pick a topic, answer at your own pace, and see exactly where you stand — with explanations for every answer and class-wide analytics.</p>
+    <div class="stat-strip">
+      <div><b>{{ stats.questions }}</b><span>Questions</span></div>
+      <div><b>{{ stats.topics }}</b><span>Topics</span></div>
+      <div><b>{{ stats.attempts }}</b><span>Attempts</span></div>
+      <div><b>{{ stats.average|round|int }}%</b><span>Class avg</span></div>
+    </div>
+  </div>
+
+  <form class="card start-card" method="post" action="{{ url_for('start') }}">
+    <h2>Start a test</h2>
+    <p class="muted" style="margin:0 0 20px">Your result is saved to the class record.</p>
+    <div class="row2">
+      <label class="field">Name
+        <input class="input" name="name" required minlength="2" placeholder="e.g. Ananya Sharma" value="{{ last.name or '' }}">
+      </label>
+      <label class="field">Roll number
+        <input class="input" name="roll_no" required placeholder="e.g. 12400017" value="{{ last.roll_no or '' }}">
+      </label>
+    </div>
+    <div class="field" style="font-size:13px;font-weight:700;color:var(--ink-2)">Topic
+      <div class="pills">
+        <label class="pill"><input type="radio" name="topic" value="Mixed" checked><span>Mixed <small>{{ stats.questions }}</small></span></label>
+        {% for t in topics %}
+        <label class="pill"><input type="radio" name="topic" value="{{ t }}"><span>{{ t }} <small>{{ topic_counts[t] }}</small></span></label>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="field" style="font-size:13px;font-weight:700;color:var(--ink-2);margin-top:18px">Questions
+      <div class="segment">
+        <label><input type="radio" name="count" value="5"><span>5 · quick</span></label>
+        <label><input type="radio" name="count" value="10" checked><span>10 · standard</span></label>
+        <label><input type="radio" name="count" value="15"><span>15 · full</span></label>
+      </div>
+    </div>
+    <button class="btn btn-saffron btn-block" style="margin-top:22px">Begin Pariksha →</button>
+  </form>
+</section>
+
+<section class="how">
+  <div class="card"><div class="num">i.</div><h3>Answer</h3><p>MCQ and True/False questions, shuffled from a JSON question bank. Use the keyboard: A–D to pick, arrows to move.</p></div>
+  <div class="card"><div class="num">ii.</div><h3>Review</h3><p>Every answer is checked by its own class's <code>check_answer()</code>, then explained so you learn from mistakes.</p></div>
+  <div class="card"><div class="num">iii.</div><h3>Analyse</h3><p>Results are saved to CSV and analysed with Pandas &amp; NumPy to find the class's weak topics.</p></div>
+</section>
+{% endblock %}
