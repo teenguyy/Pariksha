@@ -81,3 +81,4 @@ A+ ≥ 90 · A ≥ 75 · B ≥ 60 · C ≥ 40 · F below 40
 
 ## Contributors
 - Nupur Shree
+- Mohit Singh
