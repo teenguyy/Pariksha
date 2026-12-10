@@ -1,84 +1,133 @@
-# परीक्षा Pariksha — Quiz Engine + Result Analyzer
+# परीक्षा Pariksha
 
-CSE101 Capstone Mini-Project, idea #5. A quiz app with a web interface and a
-console menu. Both use the same Python classes for questions, storage and analysis.
+**A quiz engine and result analyzer built in Python.**
 
-## Run it
+Students take multiple-choice and True/False tests in the browser or the terminal, get instant results with an explanation for every answer, and the whole class's results are analysed with Pandas and NumPy to find weak topics.
+
+CSE101 (Programming for Problem Solving Using Python) capstone mini-project, idea #5.
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Flask](https://img.shields.io/badge/Flask-web%20app-black)
+![Pandas](https://img.shields.io/badge/Pandas-analysis-150458)
+
+---
+
+## Screenshots
+
+| Home | Quiz |
+|---|---|
+| ![Home page](docs/screenshots/home.png) | ![Quiz page](docs/screenshots/quiz.png) |
+
+| Result | Analytics |
+|---|---|
+| ![Result page](docs/screenshots/result.png) | ![Analytics page](docs/screenshots/analytics.png) |
+
+---
+
+## Features
+
+- **60 questions** in 6 topics: Python Basics, Control Flow, Functions, Data Structures, OOP & Exceptions, Pandas & NumPy
+- **Two question types:** multiple choice and True/False, each with easy, medium and hard levels
+- **Web app** with a timer, progress bar and keyboard shortcuts (A–D to answer, arrow keys to move)
+- **Instant result** with grade, topic-wise marks and an explanation for every question
+- **Leaderboard** of each student's best attempt, filterable by topic
+- **Question bank** page to search questions and add new ones
+- **Class analytics:** data cleaning, statistics, 4 charts and a written insights summary
+- **Console menu** version of the whole app for the terminal
+
+---
+
+## How to run
 
 ```bash
+# 1. Install the libraries
 pip install -r requirements.txt
 
-python app.py          # web app  -> open http://127.0.0.1:5000
-python main.py         # console menu (option 7 also opens the web app)
-python analysis.py     # charts + reports/insights.txt only
-python generate_data.py  # rebuild the sample data (130+ attempts)
+# 2. Start the web app, then open http://127.0.0.1:5000
+python app.py
+
+# Or use the console menu
+python main.py
 ```
 
-## Files
+Other commands:
 
-| File | What it does |
-|------|--------------|
-| `main.py` | Console menu: while loop, if-elif, break/continue, input validation |
-| `app.py` | Flask web app (pages in `templates/`, design in `static/style.css`) |
-| `models.py` | Classes: `Question` → `MCQQuestion` / `TrueFalseQuestion`, `QuestionBank`, `Student`, `QuizSession`, `Result` |
-| `exceptions.py` | Custom exceptions |
-| `utils.py` | Coding patterns, recursion, generator, helpers |
-| `storage.py` | JSON question bank, CSV results |
-| `analysis.py` | Pandas cleaning, grouping, NumPy stats, 4 charts, insights file |
-| `generate_data.py` | Makes sample data, including some duplicates and missing values on purpose |
-| `data/questions.json` | 60 questions, 6 topics, MCQ + True/False, with explanations |
-| `data/results.csv`, `data/answers.csv` | Saved attempts (one row per attempt / per answer) |
-| `docs/flowchart_and_dry_run.md` | Flowchart and dry-run sheets for the report |
+```bash
+python analysis.py        # make the charts and reports/insights.txt
+python generate_data.py   # make fresh sample data (about 130 attempts)
+```
 
-## Where each unit appears (for the viva)
+---
 
-### Unit 1 – Python fundamentals
-| Requirement | Where |
+## How it works
+
+```
+questions.json  ->  Quiz (web or console)  ->  check_answer()  ->  results.csv + answers.csv
+                                                                         |
+                                     charts + insights.txt  <-  Pandas / NumPy analysis
+```
+
+1. Questions are loaded from `data/questions.json`. Each becomes an `MCQQuestion` or a `TrueFalseQuestion` object.
+2. The student enters a name and roll number, picks a topic, and gets random questions.
+3. Each question checks its own answer with `check_answer()` (polymorphism).
+4. The result is saved: one row per attempt in `results.csv`, one row per answer in `answers.csv`.
+5. `analysis.py` cleans the data, computes statistics, draws 4 charts and writes `reports/insights.txt`.
+
+---
+
+## Project structure
+
+```
+Pariksha/
+├── main.py              Console menu (while loop, if-elif, input checks)
+├── app.py               Flask web app
+├── models.py            Classes: Question, MCQQuestion, TrueFalseQuestion,
+│                        QuestionBank, Student, QuizSession, Result
+├── storage.py           Reads and writes the JSON and CSV files
+├── utils.py             Helpers: frequency count, duplicate check,
+│                        recursive binary search, ranking, generator
+├── exceptions.py        Custom exceptions
+├── analysis.py          Pandas cleaning, NumPy stats, charts, insights
+├── generate_data.py     Makes sample data
+├── data/                questions.json, results.csv, answers.csv
+├── templates/           HTML pages
+├── static/              style.css and the chart images
+├── reports/             insights.txt
+└── docs/                flowchart, dry-run sheets, screenshots
+```
+
+---
+
+## CSE101 concepts used
+
+| Unit | Concepts | Where |
+|---|---|---|
+| **1. Python fundamentals** | Menu loop with `while`, `if-elif`, `break`, `continue`; input validation with type casting; f-strings; flowchart and dry run | `main.py`, `docs/` |
+| **2. Functions and data structures** | Functions; list, tuple, set, dictionary; recursion; list comprehension; frequency count, duplicate detection, search and sort | `utils.py`, `models.py` |
+| **3. OOP** | 7 classes; encapsulation; inheritance and polymorphism; CSV and JSON storage; custom exceptions; lambda sort key; generator | `models.py`, `storage.py`, `exceptions.py` |
+| **4. Data processing** | Pandas loading, cleaning, filtering and grouping; NumPy statistics; 4 Matplotlib/Seaborn charts; insights text file | `analysis.py` |
+
+---
+
+## Sample insights
+
+From 131 cleaned attempts:
+
+- Average score **64.2%**, pass rate **86.3%**
+- Weakest topic: **OOP & Exceptions** (50.7% correct)
+- Strongest topic: **Python Basics** (79.7% correct)
+- The hardest questions were about Pandas `groupby()`, filtering and `sort_values()`
+
+Grading: A+ ≥ 90 · A ≥ 75 · B ≥ 60 · C ≥ 40 · F below 40
+
+---
+
+## Team
+
+| Name | Roll number |
 |---|---|
-| Menu-driven loop (`while`, `if-elif`, `break`) | `main.py → main()` |
-| `continue` | `main.py → ask_int()`, `take_quiz()` inner loop |
-| Input validation with type casting | `main.py → ask_int()` (`int()` inside try/except), `app.py → start()` |
-| f-strings | `main.py → show_leaderboard()` (aligned columns), `Question.display()` |
-| Flowchart / dry run | `docs/flowchart_and_dry_run.md` |
-
-### Unit 2 – Functions, data structures, patterns
-| Requirement | Where |
-|---|---|
-| Code split into functions | every module |
-| **List** | `QuestionBank.all()`, `QuizSession.questions` |
-| **Tuple** | `MCQQuestion._options`, `LETTERS`, `grade_for()` returns a tuple |
-| **Set** | `find_duplicates()`, `QuestionBank.topics()` |
-| **Dictionary** | `QuestionBank.__questions {id: Question}`, `QuizSession.answers`, `frequency_count()` |
-| Recursion | `utils.binary_search_recursive()` (used by `QuestionBank.get`), `utils.recursive_total()` |
-| List comprehension | `utils.keyword_search()`, `QuestionBank.by_topic()` |
-| Frequency count | `utils.frequency_count()` → topic counts on bank page |
-| Duplicate detection | `utils.find_duplicates()` → blocks duplicate questions in `QuestionBank.add()` |
-| Search / sort | `keyword_search()`, `binary_search_recursive()`, `rank_results()` |
-
-### Unit 3 – OOP and real-world programming:
-| Requirement | Where |
-|---|---|
-| 2–3+ classes with constructors | `models.py`: 7 classes |
-| Encapsulation | private `__answer`, `__questions`, `__name`; read-only `@property`; validating setters on `Student` |
-| Inheritance + polymorphism | `MCQQuestion` and `TrueFalseQuestion` override `check_answer()` / `parse_answer()` |
-| CSV / JSON storage | `storage.py` |
-| Custom exceptions | `exceptions.py`: `InvalidInputError`, `InvalidAnswerError`, `EmptyQuestionBankError`, `DuplicateQuestionError` |
-| Lambda as sort key | `utils.rank_results()`, `storage.save_bank()`, `app.question_bank()` |
-| Generator | `utils.question_stream()` (console quiz) |
-
-### Unit 4 – Data processing
-| Requirement | Where |
-|---|---|
-| Load into Pandas | `analysis.load_data()` |
-| Clean: duplicates, missing values | `analysis.clean()`: `drop_duplicates`, fill names by roll number, fill times with the median |
-| Filter and group | `topic_accuracy()` (groupby), `pivot_table`, `rank_list()` (sort_values), leaderboard topic filter |
-| NumPy statistics | `analysis.numpy_stats()`: mean, median, std, percentiles, pass rate, `corrcoef` |
-| 3+ charts | histogram, bar chart, Seaborn heatmap, trend line → `static/charts/` |
-| Insights text file | `reports/insights.txt` |
-
-## Grading scheme
-A+ ≥ 90 · A ≥ 75 · B ≥ 60 · C ≥ 40 · F below 40
-
-## Contributors
-- Nupur Shree
-- Mohit Singh
+| Tanishk Choudhary | 2601730254 |
+| Nupur Shree | 2601730280 |
+| Devanshu Bhargava | 2601730273 |
+| Ashutosh Yadav | 2601730233 |
+| Mohit Singh | 2601730169 |
