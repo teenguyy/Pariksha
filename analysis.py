@@ -1,14 +1,21 @@
 """
-analysis.py  -  Data processing and charts  (Unit 4)
+analysis.py
+-----------
+Data analysis of the quiz results.   (Unit 4)
 
-Steps:  load CSV with Pandas  ->  clean (missing values, duplicates)
-        ->  filter and group  ->  NumPy statistics  ->  4 charts  ->  insights.txt
+    Step 1.  Load the CSV files with Pandas
+    Step 2.  Clean the data (duplicates, missing values)
+    Step 3.  Filter and group
+    Step 4.  Statistics with NumPy
+    Step 5.  Draw 4 charts with Matplotlib and Seaborn
+    Step 6.  Write a short insights summary to a text file
 """
 
 import os
 
 import matplotlib
-matplotlib.use("Agg")                     # draw charts to files, no window needed
+matplotlib.use("Agg")           # save charts as image files, no window needed
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -16,241 +23,387 @@ import seaborn as sns
 
 import storage
 
+
+# ---------- where the output goes ----------
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CHART_DIR = os.path.join(BASE_DIR, "static", "charts")
 REPORT_DIR = os.path.join(BASE_DIR, "reports")
 INSIGHTS_FILE = os.path.join(REPORT_DIR, "insights.txt")
 
-# colours shared with the web UI
-INK, SAFFRON, TEAL, RED, PAPER, MUTED = "#1d2433", "#e07a1f", "#1f7a6d", "#c2413b", "#fbf8f1", "#8a8172"
-DIFFICULTY_ORDER = ["easy", "medium", "hard"]
+
+# ---------- colours (same as the website) ----------
+
+INK = "#1d2433"
+SAFFRON = "#e07a1f"
+PAPER = "#fbf8f1"
+GREY = "#8a8172"
 
 
-# =============================================================================
-# 1. Load
-# =============================================================================
+
+# ============================================================
+#  Step 1.  Load
+# ============================================================
+
 def load_data():
     results = pd.read_csv(storage.RESULTS_FILE)
     answers = pd.read_csv(storage.ANSWERS_FILE)
     return results, answers
 
 
-# =============================================================================
-# 2. Clean
-# =============================================================================
-def clean(results, answers):
-    """Remove duplicates and fill missing values. Returns (results, answers, report)."""
-    report = {"raw_attempts": len(results), "raw_answers": len(answers)}
 
-    # duplicates
+# ============================================================
+#  Step 2.  Clean
+# ============================================================
+
+def clean(results, answers):
+    """
+    Remove duplicate rows and fill missing values.
+    Returns the clean tables and a small report of what was fixed.
+    """
+
+    report = {}
+    report["raw_attempts"] = len(results)
+
+
+    # --- 1. remove duplicate rows ---
+
     report["duplicate_attempts"] = int(results.duplicated().sum())
     report["duplicate_answers"] = int(answers.duplicated().sum())
+
     results = results.drop_duplicates().copy()
     answers = answers.drop_duplicates().copy()
 
-    # types
+
+    # --- 2. make sure dates and numbers have the right type ---
+
     results["timestamp"] = pd.to_datetime(results["timestamp"], errors="coerce")
-    for col in ["total", "correct", "wrong", "skipped", "score_pct", "time_taken_sec"]:
-        results[col] = pd.to_numeric(results[col], errors="coerce")
 
-    # missing names: look the name up from another attempt with the same roll number
+    number_columns = ["total", "correct", "wrong", "skipped", "score_pct", "time_taken_sec"]
+
+    for column in number_columns:
+        results[column] = pd.to_numeric(results[column], errors="coerce")
+
+
+    # --- 3. missing name: take it from another row with the same roll number ---
+
     report["missing_names"] = int(results["name"].isna().sum())
-    known = results.dropna(subset=["name"]).groupby("roll_no")["name"].first()
-    results["name"] = results["name"].fillna(results["roll_no"].map(known)).fillna("Unknown")
 
-    # missing time: use the median seconds-per-question x number of questions
+    rows_with_name = results.dropna(subset=["name"])
+    name_of_roll = rows_with_name.groupby("roll_no")["name"].first()
+
+    results["name"] = results["name"].fillna(results["roll_no"].map(name_of_roll))
+    results["name"] = results["name"].fillna("Unknown")
+
+
+    # --- 4. missing time: median seconds per question x number of questions ---
+
     report["missing_times"] = int(results["time_taken_sec"].isna().sum())
-    per_question = (results["time_taken_sec"] / results["total"]).median()
-    results["time_taken_sec"] = results["time_taken_sec"].fillna(
-        (results["total"] * per_question).round(1))
 
-    # drop rows that are still unusable
-    results = results.dropna(subset=["timestamp", "score_pct"])
-    answers["is_correct"] = pd.to_numeric(answers["is_correct"], errors="coerce").fillna(0).astype(int)
-    answers["answered"] = answers["given"].notna()
+    seconds_per_question = (results["time_taken_sec"] / results["total"]).median()
+    estimated_time = (results["total"] * seconds_per_question).round(1)
+
+    results["time_taken_sec"] = results["time_taken_sec"].fillna(estimated_time)
+
+
+    # --- 5. answers: is_correct must be 0 or 1 ---
+
+    answers["is_correct"] = pd.to_numeric(answers["is_correct"], errors="coerce")
+    answers["is_correct"] = answers["is_correct"].fillna(0).astype(int)
+
 
     report["clean_attempts"] = len(results)
-    report["clean_answers"] = len(answers)
+
     return results, answers, report
 
 
-# =============================================================================
-# 3. Filter and group
-# =============================================================================
+
+# ============================================================
+#  Step 3.  Filter and group
+# ============================================================
+
 def topic_accuracy(answers):
-    """% correct for each topic, weakest first."""
-    table = (answers.groupby("topic")["is_correct"]
-             .agg(accuracy="mean", attempts="count")
-             .reset_index())
+    """Percentage of correct answers for each topic. Weakest topic first."""
+
+    table = answers.groupby("topic")["is_correct"].mean().reset_index()
+
+    table.columns = ["topic", "accuracy"]
     table["accuracy"] = (table["accuracy"] * 100).round(1)
+
     return table.sort_values("accuracy")
 
 
+
 def topic_difficulty_matrix(answers):
-    pivot = answers.pivot_table(index="topic", columns="difficulty",
-                                values="is_correct", aggfunc="mean") * 100
-    return pivot.reindex(columns=[d for d in DIFFICULTY_ORDER if d in pivot.columns]).round(1)
+    """Table of accuracy: one row per topic, one column per difficulty."""
+
+    matrix = answers.pivot_table(index="topic",
+                                 columns="difficulty",
+                                 values="is_correct",
+                                 aggfunc="mean")
+
+    matrix = (matrix * 100).round(1)
+
+    return matrix[["easy", "medium", "hard"]]
+
 
 
 def rank_list(results, top=None):
-    """Best attempt of each student, ranked by score then by speed."""
-    best = (results.sort_values(["score_pct", "time_taken_sec"], ascending=[False, True])
-                   .drop_duplicates(subset="roll_no"))
-    counts = results.groupby("roll_no").size().rename("attempts")
-    best = best.join(counts, on="roll_no").reset_index(drop=True)
+    """Best attempt of every student. Ranked by score, then by speed."""
+
+    ranked = results.sort_values(["score_pct", "time_taken_sec"],
+                                 ascending=[False, True])
+
+    # keep only the best attempt of each student
+    best = ranked.drop_duplicates(subset="roll_no").copy()
+
+    # how many attempts each student made
+    attempts = results.groupby("roll_no").size()
+    best["attempts"] = best["roll_no"].map(attempts)
+
+    best = best.reset_index(drop=True)
     best.insert(0, "rank", range(1, len(best) + 1))
-    return best.head(top) if top else best
+
+    if top:
+        return best.head(top)
+
+    return best
 
 
-def hardest_questions(answers, bank=None, n=5, min_attempts=5):
-    stats = (answers.groupby("question_id")["is_correct"]
-             .agg(accuracy="mean", attempts="count").reset_index())
-    stats = stats[stats["attempts"] >= min_attempts]
+
+def hardest_questions(answers, bank, how_many=5):
+    """Questions with the lowest percentage of correct answers."""
+
+    stats = answers.groupby("question_id")["is_correct"].agg(["mean", "count"]).reset_index()
+    stats.columns = ["question_id", "accuracy", "attempts"]
+
+    stats = stats[stats["attempts"] >= 5]             # ignore rarely-asked questions
     stats["accuracy"] = (stats["accuracy"] * 100).round(1)
-    stats = stats.sort_values("accuracy").head(n)
-    if bank is not None:
-        lookup = {q.qid: q for q in bank.all()}
-        stats["text"] = stats["question_id"].map(lambda i: lookup[i].text if i in lookup else "?")
-        stats["topic"] = stats["question_id"].map(lambda i: lookup[i].topic if i in lookup else "?")
+    stats = stats.sort_values("accuracy").head(how_many)
+
+    texts = []
+    topics = []
+
+    for qid in stats["question_id"]:
+        question = bank.get(qid)
+        texts.append(question.text)
+        topics.append(question.topic)
+
+    stats["text"] = texts
+    stats["topic"] = topics
+
     return stats
 
 
+
 def daily_trend(results):
-    daily = results.set_index("timestamp").resample("D")["score_pct"].mean().dropna()
-    return daily, daily.rolling(7, min_periods=1).mean()
+    """Average score of each day, and a 7-day moving average."""
+
+    daily = results.set_index("timestamp")["score_pct"].resample("D").mean().dropna()
+    rolling = daily.rolling(7, min_periods=1).mean()
+
+    return daily, rolling
 
 
-# =============================================================================
-# 4. NumPy statistics
-# =============================================================================
+
+# ============================================================
+#  Step 4.  NumPy statistics
+# ============================================================
+
 def numpy_stats(results):
-    scores = results["score_pct"].to_numpy(dtype=float)
-    times = results["time_taken_sec"].to_numpy(dtype=float)
-    per_q = times / results["total"].to_numpy(dtype=float)
-    corr = np.corrcoef(per_q, scores)[0, 1] if len(scores) > 2 else float("nan")
-    return {
-        "attempts": int(scores.size),
-        "mean": float(np.mean(scores)),
-        "median": float(np.median(scores)),
-        "std": float(np.std(scores)),
-        "p25": float(np.percentile(scores, 25)),
-        "p75": float(np.percentile(scores, 75)),
-        "max": float(np.max(scores)),
-        "min": float(np.min(scores)),
-        "pass_rate": float(np.mean(scores >= 40) * 100),
-        "avg_sec_per_q": float(np.mean(per_q)),
-        "time_score_corr": float(corr),
+
+    scores = results["score_pct"].to_numpy()
+    times = results["time_taken_sec"].to_numpy()
+    totals = results["total"].to_numpy()
+
+    seconds_per_question = times / totals
+
+    stats = {
+        "attempts": len(scores),
+        "mean": np.mean(scores),
+        "median": np.median(scores),
+        "std": np.std(scores),
+        "p25": np.percentile(scores, 25),
+        "p75": np.percentile(scores, 75),
+        "pass_rate": np.mean(scores >= 40) * 100,
+        "avg_sec_per_q": np.mean(seconds_per_question),
+        "time_score_corr": np.corrcoef(seconds_per_question, scores)[0, 1],
     }
 
-
-# =============================================================================
-# 5. Charts
-# =============================================================================
-def _style():
-    sns.set_theme(style="whitegrid", font="DejaVu Sans")
-    plt.rcParams.update({"figure.facecolor": PAPER, "axes.facecolor": PAPER,
-                         "axes.edgecolor": "#e6dccb", "grid.color": "#ece4d4",
-                         "axes.titleweight": "bold", "axes.titlesize": 13,
-                         "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
-                         "text.color": INK, "axes.titlelocation": "left"})
+    return stats
 
 
-def _save(fig, name):
+
+# ============================================================
+#  Step 5.  Charts
+# ============================================================
+
+def set_chart_style():
+    sns.set_theme(style="whitegrid")
+
+    plt.rcParams["figure.facecolor"] = PAPER
+    plt.rcParams["axes.facecolor"] = PAPER
+    plt.rcParams["axes.titleweight"] = "bold"
+    plt.rcParams["axes.titlelocation"] = "left"
+
+
+
+def save_chart(fig, file_name):
     os.makedirs(CHART_DIR, exist_ok=True)
-    path = os.path.join(CHART_DIR, name)
+
     fig.tight_layout()
-    fig.savefig(path, dpi=130)
+    fig.savefig(os.path.join(CHART_DIR, file_name), dpi=130)
     plt.close(fig)
-    return name
+
+    return file_name
+
 
 
 def chart_score_distribution(results, stats):
+    """Chart 1: histogram of scores."""
+
     fig, ax = plt.subplots(figsize=(7, 4))
-    sns.histplot(results["score_pct"], bins=np.arange(0, 110, 10), color=INK, alpha=0.85,
-                 edgecolor=PAPER, ax=ax)
-    ax.axvline(stats["mean"], color=SAFFRON, lw=2.5, ls="--")
-    ax.text(0.02, 0.95, f"mean {stats['mean']:.1f}%   median {stats['median']:.0f}%",
+
+    sns.histplot(results["score_pct"], bins=range(0, 110, 10),
+                 color=INK, edgecolor=PAPER, ax=ax)
+
+    ax.axvline(stats["mean"], color=SAFFRON, linewidth=2.5, linestyle="--")
+
+    ax.text(0.02, 0.95, f"mean {stats['mean']:.1f}%",
             transform=ax.transAxes, color=SAFFRON, fontweight="bold", va="top")
-    ax.set(title="Score distribution", xlabel="Score (%)", ylabel="Number of attempts")
-    return _save(fig, "score_distribution.png")
+
+    ax.set_title("Score distribution")
+    ax.set_xlabel("Score (%)")
+    ax.set_ylabel("Number of attempts")
+
+    return save_chart(fig, "score_distribution.png")
+
 
 
 def chart_topic_accuracy(topic_table):
+    """Chart 2: bar chart of topic accuracy. Weakest topic in orange."""
+
     fig, ax = plt.subplots(figsize=(7, 4))
-    colours = [SAFFRON if i == 0 else INK for i in range(len(topic_table))]
+
+    colours = [INK] * len(topic_table)
+    colours[0] = SAFFRON                          # first row = weakest topic
+
     ax.barh(topic_table["topic"], topic_table["accuracy"], color=colours, height=0.6)
-    for y, value in enumerate(topic_table["accuracy"]):
-        ax.text(value + 1, y, f"{value:.0f}%", va="center", fontsize=10)
+
+    for position, value in enumerate(topic_table["accuracy"]):
+        ax.text(value + 1, position, f"{value:.0f}%", va="center")
+
     ax.set_xlim(0, 105)
-    ax.set(title="Topic-wise accuracy (weakest highlighted)", xlabel="% answers correct", ylabel="")
-    return _save(fig, "topic_accuracy.png")
+    ax.set_title("Topic-wise accuracy (weakest highlighted)")
+    ax.set_xlabel("% answers correct")
+
+    return save_chart(fig, "topic_accuracy.png")
+
 
 
 def chart_difficulty_heatmap(matrix):
+    """Chart 3: heatmap of topic x difficulty."""
+
     fig, ax = plt.subplots(figsize=(7, 4))
-    cmap = sns.blend_palette(["#c2413b", "#f3d9a6", "#1f7a6d"], as_cmap=True)
-    sns.heatmap(matrix, annot=True, fmt=".0f", cmap=cmap, vmin=20, vmax=100,
-                linewidths=2, linecolor=PAPER, cbar_kws={"label": "% correct"}, ax=ax)
-    ax.set(title="Accuracy by topic and difficulty", xlabel="", ylabel="")
-    return _save(fig, "difficulty_heatmap.png")
+
+    sns.heatmap(matrix, annot=True, fmt=".0f", cmap="RdYlGn",
+                vmin=20, vmax=100, linewidths=2, ax=ax,
+                cbar_kws={"label": "% correct"})
+
+    ax.set_title("Accuracy by topic and difficulty")
+    ax.set_xlabel("")
+    ax.set_ylabel("")
+
+    return save_chart(fig, "difficulty_heatmap.png")
+
 
 
 def chart_daily_trend(daily, rolling):
+    """Chart 4: line chart of the class average over time."""
+
     fig, ax = plt.subplots(figsize=(7, 4))
-    ax.plot(daily.index, daily.values, "o", color=MUTED, alpha=0.55, ms=5, label="Daily average")
-    ax.plot(rolling.index, rolling.values, color=SAFFRON, lw=2.8, label="7-day average")
-    ax.set(title="Class average over time", ylabel="Score (%)", ylim=(0, 100))
-    ax.legend(frameon=False, loc="lower right")
+
+    ax.plot(daily.index, daily.values, "o", color=GREY, alpha=0.6, label="Daily average")
+    ax.plot(rolling.index, rolling.values, color=SAFFRON, linewidth=2.8, label="7-day average")
+
+    ax.set_ylim(0, 100)
+    ax.set_title("Class average over time")
+    ax.set_ylabel("Score (%)")
+    ax.legend(loc="lower right")
+
     fig.autofmt_xdate()
-    return _save(fig, "daily_trend.png")
+
+    return save_chart(fig, "daily_trend.png")
 
 
-# =============================================================================
-# 6. Insights text file
-# =============================================================================
+
+# ============================================================
+#  Step 6.  Insights text file
+# ============================================================
+
 def write_insights(report, stats, topics, hardest, ranks):
-    os.makedirs(REPORT_DIR, exist_ok=True)
-    weakest, strongest = topics.iloc[0], topics.iloc[-1]
-    lines = [
-        "PARIKSHA - INSIGHTS SUMMARY",
-        "=" * 40,
-        f"Attempts analysed : {stats['attempts']}  (from {report['raw_attempts']} raw rows)",
-        f"Cleaning          : removed {report['duplicate_attempts']} duplicate attempts and "
-        f"{report['duplicate_answers']} duplicate answers; filled {report['missing_names']} missing "
-        f"names and {report['missing_times']} missing times.",
-        "",
-        f"Average score     : {stats['mean']:.1f}%   (median {stats['median']:.1f}%, std {stats['std']:.1f})",
-        f"Middle 50%        : {stats['p25']:.0f}% to {stats['p75']:.0f}%",
-        f"Pass rate (>=40%) : {stats['pass_rate']:.1f}%",
-        f"Avg time/question : {stats['avg_sec_per_q']:.1f} seconds",
-        f"Time vs score     : correlation {stats['time_score_corr']:+.2f} "
-        f"({'little' if abs(stats['time_score_corr']) < 0.3 else 'a clear'} link between speed and marks)",
-        "",
-        f"Weakest topic     : {weakest['topic']} ({weakest['accuracy']:.1f}% correct)",
-        f"Strongest topic   : {strongest['topic']} ({strongest['accuracy']:.1f}% correct)",
-        "",
-        "Hardest questions:",
-    ]
+
+    weakest = topics.iloc[0]
+    strongest = topics.iloc[-1]
+
+    lines = []
+
+    lines.append("PARIKSHA - INSIGHTS SUMMARY")
+    lines.append("=" * 40)
+    lines.append(f"Attempts analysed : {stats['attempts']}  (from {report['raw_attempts']} raw rows)")
+    lines.append(f"Cleaning          : removed {report['duplicate_attempts']} duplicate attempts "
+                 f"and {report['duplicate_answers']} duplicate answers;")
+    lines.append(f"                    filled {report['missing_names']} missing names "
+                 f"and {report['missing_times']} missing times.")
+    lines.append("")
+    lines.append(f"Average score     : {stats['mean']:.1f}%   (median {stats['median']:.1f}%, std {stats['std']:.1f})")
+    lines.append(f"Middle 50%        : {stats['p25']:.0f}% to {stats['p75']:.0f}%")
+    lines.append(f"Pass rate (>=40%) : {stats['pass_rate']:.1f}%")
+    lines.append(f"Avg time/question : {stats['avg_sec_per_q']:.1f} seconds")
+    lines.append(f"Time vs score     : correlation {stats['time_score_corr']:+.2f}")
+    lines.append("")
+    lines.append(f"Weakest topic     : {weakest['topic']} ({weakest['accuracy']:.1f}% correct)")
+    lines.append(f"Strongest topic   : {strongest['topic']} ({strongest['accuracy']:.1f}% correct)")
+    lines.append("")
+    lines.append("Hardest questions:")
+
     for _, row in hardest.iterrows():
-        lines.append(f"  Q{row['question_id']}  {row['accuracy']:.0f}% correct  [{row.get('topic', '')}] {row.get('text', '')}")
-    lines += ["", "Top 5 students (best attempt):"]
+        lines.append(f"  Q{row['question_id']}  {row['accuracy']:.0f}% correct  [{row['topic']}] {row['text']}")
+
+    lines.append("")
+    lines.append("Top 5 students (best attempt):")
+
     for _, row in ranks.head(5).iterrows():
         lines.append(f"  {row['rank']}. {row['name']:<20} {row['score_pct']:.1f}%  ({row['topic']})")
-    lines += ["", f"Advice: revise '{weakest['topic']}' first, especially its hard questions."]
+
+    lines.append("")
+    lines.append(f"Advice: revise '{weakest['topic']}' first, especially its hard questions.")
+
     text = "\n".join(lines)
-    with open(INSIGHTS_FILE, "w", encoding="utf-8") as f:
-        f.write(text + "\n")
+
+    os.makedirs(REPORT_DIR, exist_ok=True)
+
+    with open(INSIGHTS_FILE, "w", encoding="utf-8") as file:
+        file.write(text + "\n")
+
     return text
 
 
-# =============================================================================
-# Run everything
-# =============================================================================
+
+# ============================================================
+#  Run every step
+# ============================================================
+
 def run_full_analysis(bank=None):
+
     if bank is None:
         bank = storage.load_bank()
+
+    # steps 1 and 2
     raw_results, raw_answers = load_data()
     results, answers, report = clean(raw_results, raw_answers)
+
+    # steps 3 and 4
     stats = numpy_stats(results)
     topics = topic_accuracy(answers)
     matrix = topic_difficulty_matrix(answers)
@@ -258,19 +411,35 @@ def run_full_analysis(bank=None):
     hardest = hardest_questions(answers, bank)
     daily, rolling = daily_trend(results)
 
-    _style()
+    # step 5
+    set_chart_style()
+
     charts = [
         ("Score distribution", chart_score_distribution(results, stats)),
         ("Topic-wise accuracy", chart_topic_accuracy(topics)),
         ("Topic x difficulty", chart_difficulty_heatmap(matrix)),
         ("Trend over time", chart_daily_trend(daily, rolling)),
     ]
+
+    # step 6
     insights = write_insights(report, stats, topics, hardest, ranks)
-    return {"report": report, "stats": stats, "topics": topics, "ranks": ranks,
-            "hardest": hardest, "charts": charts, "insights": insights}
+
+    return {
+        "report": report,
+        "stats": stats,
+        "topics": topics,
+        "ranks": ranks,
+        "hardest": hardest,
+        "charts": charts,
+        "insights": insights,
+    }
+
 
 
 if __name__ == "__main__":
+
     output = run_full_analysis()
+
     print(output["insights"])
-    print(f"\nCharts saved in {CHART_DIR}")
+    print()
+    print("Charts saved in:", CHART_DIR)
