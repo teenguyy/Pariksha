@@ -55,7 +55,7 @@ python generate_data.py  # rebuild the sample data (130+ attempts)
 | Duplicate detection | `utils.find_duplicates()` → blocks duplicate questions in `QuestionBank.add()` |
 | Search / sort | `keyword_search()`, `binary_search_recursive()`, `rank_results()` |
 
-### Unit 3 – OOP and real-world programming
+### Unit 3 – OOP and real-world programming:
 | Requirement | Where |
 |---|---|
 | 2–3+ classes with constructors | `models.py`: 7 classes |
